@@ -1,0 +1,908 @@
+# Copyright (C) 2026 Rodrigo Stemann
+# This file is distributed under the GPL-2.0-or-later license.
+msgid ""
+msgstr ""
+"Project-Id-Version: Beyond Optimization 2.1.0\n"
+"Report-Msgid-Bugs-To: https://www.beyondagency.cl\n"
+"POT-Creation-Date: 2026-12-10 00:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"X-Domain: beyond-optimization\n"
+
+#: includes/class-beyondopt-admin.php:45
+msgid "Open"
+msgstr ""
+
+#. translators: 1: total size before, 2: total size now.
+#: includes/class-beyondopt-admin.php:81 includes/class-beyondopt-admin.php:190
+#, php-format
+msgid "They weighed %1$s, now %2$s"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:82 includes/class-beyondopt-admin.php:194
+msgid "No images optimized yet."
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:83
+msgid "Done · reload"
+msgstr ""
+
+#. translators: %d: number of images processed.
+#: includes/class-beyondopt-admin.php:85
+#, php-format
+msgid "Paused · %d processed."
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:86
+msgid "Continue"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:87
+msgid "Unexpected response"
+msgstr ""
+
+#. translators: 1: images reviewed, 2: total images.
+#: includes/class-beyondopt-admin.php:89
+#, php-format
+msgid "Working in the background… %1$s of %2$s"
+msgstr ""
+
+#. translators: %d: number of images with errors. Appended to other progress messages.
+#: includes/class-beyondopt-admin.php:91
+#, php-format
+msgid " · %d with errors"
+msgstr ""
+
+#. translators: 1: number of images processed, 2: optional " · N with errors" text.
+#: includes/class-beyondopt-admin.php:93
+#, php-format
+msgid "Finished · %1$d processed%2$s. Site cache cleared."
+msgstr ""
+
+#. translators: %d: number of images restored.
+#: includes/class-beyondopt-admin.php:95 includes/class-beyondopt-admin.php:97
+#, php-format
+msgid "Restored %d image. Site cache cleared."
+msgid_plural "Restored %d images. Site cache cleared."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of images processed, 2: optional " · N with errors" text.
+#: includes/class-beyondopt-admin.php:99
+#, php-format
+msgid "Optimizing… %1$d processed%2$s"
+msgstr ""
+
+#. translators: 1: number of images processed, 2: optional " · N with errors" text.
+#: includes/class-beyondopt-admin.php:101
+#, php-format
+msgid "Restoring… %1$d processed%2$s"
+msgstr ""
+
+#. translators: %s: error message.
+#: includes/class-beyondopt-admin.php:103
+#, php-format
+msgid "Stopped: %s. Check the site before continuing."
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:104
+msgid "Starting…"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:105
+#: includes/class-beyondopt-admin.php:424
+msgid "Restoring…"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:106
+msgid "Pausing when the current batch ends…"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:107
+msgid ""
+"Put every image back to its original? The WebP files are deleted and the "
+"site shows the JPG/PNG files again."
+msgstr ""
+
+#. translators: %d: quality from 40 to 100.
+#: includes/class-beyondopt-admin.php:133
+#, php-format
+msgid "Quality %d"
+msgstr ""
+
+#. translators: %d: maximum size in pixels.
+#: includes/class-beyondopt-admin.php:135
+#, php-format
+msgid "Max. %d px"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:135
+msgid "No maximum size"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:136
+msgid "No WebP"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:142
+msgid "dimensions"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:144
+msgid "compresses the original"
+msgstr ""
+
+#. translators: %d: number of exclusions.
+#: includes/class-beyondopt-admin.php:146
+#, php-format
+msgid "%d excluded"
+msgid_plural "%d excluded"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-beyondopt-admin.php:157
+msgid "No image library"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:157
+msgid "no WebP"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:162
+msgid "Settings saved."
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:164
+msgid "The images with errors are pending again."
+msgstr ""
+
+#. translators: 1: images reviewed, 2: total images. Both are wrapped in HTML.
+#: includes/class-beyondopt-admin.php:180
+#, php-format
+msgid "%1$s of %2$s image reviewed"
+msgid_plural "%1$s of %2$s images reviewed"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of images outside the media library.
+#: includes/class-beyondopt-admin.php:202
+#, php-format
+msgid "Includes %s outside the media library (sliders, theme)."
+msgstr ""
+
+#. translators: %s: number of pending images.
+#: includes/class-beyondopt-admin.php:212
+#, php-format
+msgid "Optimize %s image"
+msgid_plural "Optimize %s images"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-beyondopt-admin.php:213
+msgid "All optimized"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:216
+msgid "Pause"
+msgstr ""
+
+#. translators: %d: number of images with errors.
+#: includes/class-beyondopt-admin.php:228
+#, php-format
+msgid "%d with errors"
+msgid_plural "%d with errors"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-beyondopt-admin.php:231
+#: includes/class-beyondopt-admin.php:583
+msgid "Retry"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:232
+msgid "See them in the media library"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:239
+msgid "Settings"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:245
+msgid "Quality"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:247
+msgid "75 passes PageSpeed with no visible difference. Higher = heavier files."
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:251
+msgid "Maximum size"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:252
+msgid "px per side, without distortion (0 = no limit)"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:256
+msgid "Optimize new uploads"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:257
+msgid "Create WebP"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:257
+msgid "Next to the original, with the same name: photo.jpg → photo.webp."
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:258
+msgid "Show WebP on the site"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:258
+msgid "The HTML points straight to the WebP. No JavaScript: a single download."
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:259
+msgid "Lazy loading"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:259
+msgid ""
+"Images below the fold load as they get close. The ones at the top load right "
+"away."
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:263
+msgid "More options"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:265
+msgid "No lazy loading for the first"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:266
+msgid ""
+"content images (the header never gets lazy loading). Raise it if there is a "
+"large slider at the top."
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:269
+msgid "Lazy loading for backgrounds"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:269
+msgid ""
+"Section backgrounds (Elementor) and inline backgrounds, with a tiny script. "
+"The first sections load right away."
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:272
+msgid "No background lazy loading for the first"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:273
+msgid "sections (the hero or top slider must be among them)."
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:276
+msgid "Also images outside the media library"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:276
+msgid ""
+"Slider Revolution, sizes created by the theme and similar. Only the WebP is "
+"created; the file itself is not touched."
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:277
+msgid "Also compress and resize the JPG/PNG"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:277
+msgid ""
+"Off, the original is never touched and deactivating the plugin leaves the "
+"site as it was. On, the original goes to the backup folder and deactivating "
+"offers to put it back."
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:278
+msgid "Lossless PNG to WebP"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:278
+msgid "For logos or graphics with fine edges. Heavier files."
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:279
+msgid ".htaccess fallback"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:279
+msgid "For backgrounds inside CSS files (Elementor). Only in uploads."
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:280
+msgid "Add width and height to images"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:280
+msgid ""
+"Prevents layout shifts while loading (CLS). Check the site after turning it "
+"on."
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:281
+msgid "Prioritize the main image"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:281
+msgid ""
+"The first large image loads without lazy loading and with high priority, and "
+"the first section background (Elementor) is preloaded. Improves LCP."
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:284
+msgid "Exclude"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:286
+msgid ""
+"One per line: part of a URL, file name or class. Those images stay as JPG/"
+"PNG and without lazy loading."
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:289
+msgid "Long browser caching"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:289
+msgid ""
+"CSS, JS, images and fonts stay in the visitor's browser for one year (some "
+"hosts send only days). Goes in the root .htaccess and tests itself."
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:290
+msgid "Load CSS without blocking"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:290
+msgid ""
+"The listed stylesheets do not hold back the page. Only for CSS that is not "
+"visible at the top (footer icons, for example): check the site after turning "
+"it on."
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:293
+msgid "Non-blocking CSS"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:295
+msgid ""
+"One per line: part of the stylesheet URL or id. Only applied with the switch "
+"above turned on."
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:299
+msgid "Save"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:304
+msgid "Originals"
+msgstr ""
+
+#. translators: %s: number of images.
+#: includes/class-beyondopt-admin.php:308
+#, php-format
+msgid "%s with its original in the backup folder"
+msgid_plural "%s with their original in the backup folder"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-beyondopt-admin.php:310
+msgid "Untouched: the plugin has not modified them"
+msgstr ""
+
+#. translators: 1: number of images, 2: backup folder path wrapped in <code>.
+#: includes/class-beyondopt-admin.php:320
+#, php-format
+msgid ""
+"%1$s image has a compressed JPG/PNG; its original is intact in %2$s, with "
+"the same folders. The rest keep their original in place."
+msgid_plural ""
+"%1$s images have a compressed JPG/PNG; their originals are intact in %2$s, "
+"with the same folders. The rest keep their original in place."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-beyondopt-admin.php:327
+msgid ""
+"The JPG/PNG files are exactly as they were: the plugin only creates the WebP "
+"next to them. If it is deactivated, the site shows the originals again right "
+"away."
+msgstr ""
+
+#. translators: %s: link to the media library in list mode.
+#: includes/class-beyondopt-admin.php:333
+#, php-format
+msgid "For a single image: %s, Optimization column."
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:334
+msgid "Media library in list view"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:338
+msgid "Restore the originals of all images"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:338
+msgid "Remove the optimization from all images"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:362
+#: includes/class-beyondopt-admin.php:376
+msgid "Tested: it works."
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:363
+#: includes/class-beyondopt-admin.php:377
+msgid "Tested: the server does not apply it (no effect on the site)."
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:364
+#: includes/class-beyondopt-admin.php:378
+msgid "The test failed and the rule removed itself."
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:365
+msgid "It could not be tested."
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:366
+msgid "The root .htaccess cannot be written."
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:379
+msgid "It will be tested when the first image is optimized."
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:415
+msgid "What should happen to the images?"
+msgstr ""
+
+#. translators: %s: number of images.
+#: includes/class-beyondopt-admin.php:417
+#, php-format
+msgid ""
+"%s image has a compressed JPG/PNG. Its original is saved in the backup "
+"folder."
+msgid_plural ""
+"%s images have a compressed JPG/PNG. Their originals are saved in the backup "
+"folder."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-beyondopt-admin.php:418
+msgid "Restore the originals and deactivate"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:419
+msgid "Keep them optimized and deactivate"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:420
+msgid ""
+"The originals were never touched: after deactivating, the site shows them "
+"exactly as before. The WebP files stay on the server unused, unless you "
+"delete them."
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:421
+msgid "Deactivate and keep the WebP files"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:422
+msgid "Delete the WebP files and deactivate"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:423
+msgid "Cancel"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:425
+msgid "unexpected response"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:426
+msgid "Waiting for a running batch to finish…"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:427
+msgid "Done. Deactivating…"
+msgstr ""
+
+#. translators: 1: images restored so far, 2: total images.
+#: includes/class-beyondopt-admin.php:429
+#, php-format
+msgid "Restoring… %1$d of %2$d"
+msgstr ""
+
+#. translators: %s: error message.
+#: includes/class-beyondopt-admin.php:431
+#, php-format
+msgid "Stopped (%s). The plugin was not deactivated."
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:443
+#: includes/class-beyondopt-admin.php:455
+#: includes/class-beyondopt-admin.php:471
+#: includes/class-beyondopt-admin.php:518
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:545
+msgid "Optimization"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:578
+msgid "No change"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:580
+msgid "Restore"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:583
+msgid "Error"
+msgstr ""
+
+#: includes/class-beyondopt-admin.php:585
+msgid "Optimize"
+msgstr ""
+
+#: includes/class-beyondopt-batch.php:46
+msgid "Every 5 minutes (Beyond Optimization)"
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: includes/class-beyondopt-cache.php:170
+#, php-format
+msgid "Home page HTTP %d: the rule was removed."
+msgstr ""
+
+#: includes/class-beyondopt-cli.php:24
+msgid "yes"
+msgstr ""
+
+#: includes/class-beyondopt-cli.php:25
+msgid "no"
+msgstr ""
+
+#. translators: 1: image library name, 2: yes/no.
+#: includes/class-beyondopt-cli.php:28
+#, php-format
+msgid "Library: %1$s · WebP: %2$s"
+msgstr ""
+
+#: includes/class-beyondopt-cli.php:28
+msgid "none"
+msgstr ""
+
+#. translators: 1: total, 2: reviewed, 3: optimized, 4: unchanged, 5: errors, 6: pending.
+#: includes/class-beyondopt-cli.php:30
+#, php-format
+msgid ""
+"JPG/PNG images: %1$d · reviewed: %2$d (optimized %3$d, unchanged %4$d) · "
+"errors: %5$d · pending: %6$d"
+msgstr ""
+
+#. translators: 1: size before, 2: size now, 3: saving percentage.
+#: includes/class-beyondopt-cli.php:32
+#, php-format
+msgid "Size: %1$s → %2$s (−%3$d%%)"
+msgstr ""
+
+#. translators: 1: " [off]" or empty, 2: total, 3: with WebP, 4: unchanged, 5: errors, 6: pending, 7: size before, 8: size now.
+#: includes/class-beyondopt-cli.php:36
+#, php-format
+msgid ""
+"Outside the media library%1$s: %2$d (with WebP %3$d, unchanged %4$d, errors "
+"%5$d, pending %6$d) · %7$s → %8$s"
+msgstr ""
+
+#: includes/class-beyondopt-cli.php:36
+msgid "off"
+msgstr ""
+
+#: includes/class-beyondopt-cli.php:37
+msgid "Background:"
+msgstr ""
+
+#: includes/class-beyondopt-cli.php:37
+msgid "working (WP-Cron every 5 min)"
+msgstr ""
+
+#: includes/class-beyondopt-cli.php:37
+msgid "stopped"
+msgstr ""
+
+#. translators: 1: quality, 2: max size, 3-7: yes/no/active values.
+#: includes/class-beyondopt-cli.php:39
+#, php-format
+msgid ""
+"Settings: quality %1$d · max. %2$d px · WebP %3$s · serve WebP %4$s "
+"· .htaccess %5$s · dimensions %6$s · LCP %7$s"
+msgstr ""
+
+#: includes/class-beyondopt-cli.php:39 includes/class-beyondopt-cli.php:46
+msgid "active"
+msgstr ""
+
+#: includes/class-beyondopt-cli.php:43
+msgid ".htaccess test:"
+msgstr ""
+
+#: includes/class-beyondopt-cli.php:48
+msgid "test:"
+msgstr ""
+
+#. translators: 1: long cache state, 2: non-blocking stylesheet list or "no".
+#: includes/class-beyondopt-cli.php:51
+#, php-format
+msgid "Long cache: %1$s · Non-blocking CSS: %2$s"
+msgstr ""
+
+#. translators: %d: number of images.
+#: includes/class-beyondopt-cli.php:104
+#, php-format
+msgid "%d image with errors is pending again."
+msgid_plural "%d images with errors are pending again."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of files.
+#: includes/class-beyondopt-cli.php:129
+#, php-format
+msgid "Outside the media library: %d new or changed."
+msgstr ""
+
+#. translators: %d: number of images.
+#: includes/class-beyondopt-cli.php:150
+#, php-format
+msgid "%d processed. Cache cleared."
+msgid_plural "%d processed. Cache cleared."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-beyondopt-cli.php:176
+msgid "Restored."
+msgstr ""
+
+#: includes/class-beyondopt-cli.php:181
+msgid "Pass --id=<id> or --all."
+msgstr ""
+
+#: includes/class-beyondopt-cli.php:183
+msgid "Restore every image to its original?"
+msgstr ""
+
+#. translators: 1: library images restored, 2: files outside the library.
+#: includes/class-beyondopt-cli.php:201
+#, php-format
+msgid "%1$d restored · %2$d outside the media library."
+msgstr ""
+
+#. translators: %s: file path.
+#: includes/class-beyondopt-cli.php:220
+#, php-format
+msgid "Cannot read %s"
+msgstr ""
+
+#. translators: 1: .webp URLs before, 2: .webp URLs after.
+#: includes/class-beyondopt-cli.php:227
+#, php-format
+msgid ".webp URLs before: %1$d · after: %2$d"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: includes/class-beyondopt-conflicts.php:49
+#, php-format
+msgid ""
+"%s is active and also optimizes images. Deactivate it so images are not "
+"compressed twice or served as different WebP files."
+msgstr ""
+
+#: includes/class-beyondopt-conflicts.php:57
+msgid "automatic image optimization"
+msgstr ""
+
+#: includes/class-beyondopt-conflicts.php:58
+msgid "WebP creation"
+msgstr ""
+
+#: includes/class-beyondopt-conflicts.php:59
+msgid "WebP replacement"
+msgstr ""
+
+#. translators: %s: comma-separated list of LiteSpeed Cache features.
+#: includes/class-beyondopt-conflicts.php:72
+#, php-format
+msgid ""
+"LiteSpeed Cache has %s turned on. Turn it off in LiteSpeed Cache → Image "
+"Optimization."
+msgstr ""
+
+#: includes/class-beyondopt-conflicts.php:81
+msgid "LiteSpeed Cache (Media optimization → Lazy load images)"
+msgstr ""
+
+#: includes/class-beyondopt-conflicts.php:88
+msgid "WP Rocket (LazyLoad for images)"
+msgstr ""
+
+#: includes/class-beyondopt-conflicts.php:97
+msgid "WP Rocket (LazyLoad for CSS background images)"
+msgstr ""
+
+#: includes/class-beyondopt-conflicts.php:100
+msgid ""
+"Elementor (Lazy Load Background Images, in Elementor → Settings → Features)"
+msgstr ""
+
+#: includes/class-beyondopt-conflicts.php:105
+msgid "Woodmart (Theme settings → Performance → Lazy loading)"
+msgstr ""
+
+#. translators: %s: comma-separated list of lazy loading features.
+#: includes/class-beyondopt-conflicts.php:111
+#, php-format
+msgid ""
+"Another lazy loader is active: %s. Keep only one. Recommended: turn the "
+"other one off and use this plugin's, which needs no JavaScript and does not "
+"delay the main image."
+msgstr ""
+
+#: includes/class-beyondopt-conflicts.php:120
+msgid ""
+"The site runs behind Cloudflare. Turn off \".htaccess fallback\" in "
+"Settings: Cloudflare may cache the wrong version of an image. Serving "
+"through the HTML keeps working."
+msgstr ""
+
+#: includes/class-beyondopt-conflicts.php:127
+msgid ""
+"This server cannot create WebP files (no WebP support in Imagick or GD). "
+"Images will be compressed and resized, but without WebP. Ask your host to "
+"enable it."
+msgstr ""
+
+#: includes/class-beyondopt-conflicts.php:134
+msgid ""
+"The server is neither Apache nor LiteSpeed, so it does not read .htaccess "
+"files. The HTML is still rewritten; only backgrounds inside CSS files stay "
+"as JPG/PNG."
+msgstr ""
+
+#: includes/class-beyondopt-engine.php:91
+msgid "The file cannot be read."
+msgstr ""
+
+#: includes/class-beyondopt-engine.php:97
+#: includes/class-beyondopt-optimizer.php:177
+msgid "The server has neither Imagick nor GD."
+msgstr ""
+
+#. translators: %s: error message from the image library.
+#: includes/class-beyondopt-engine.php:125
+#, php-format
+msgid "Processing error: %s"
+msgstr ""
+
+#: includes/class-beyondopt-engine.php:151
+#: includes/class-beyondopt-engine.php:324
+msgid "Animated or multi-layer image: left as is."
+msgstr ""
+
+#: includes/class-beyondopt-engine.php:216
+msgid "The file content is not a valid PNG: skipped."
+msgstr ""
+
+#: includes/class-beyondopt-engine.php:217
+msgid "The file content is not a valid JPG: skipped."
+msgstr ""
+
+#: includes/class-beyondopt-engine.php:220
+msgid "Image larger than 50 megapixels: left as is."
+msgstr ""
+
+#: includes/class-beyondopt-engine.php:232
+msgid "The file could not be read."
+msgstr ""
+
+#. translators: %s: image format reported by ImageMagick.
+#: includes/class-beyondopt-engine.php:241
+#, php-format
+msgid "Unexpected format (%s)."
+msgstr ""
+
+#: includes/class-beyondopt-engine.php:256
+msgid "The temporary file could not be created."
+msgstr ""
+
+#. translators: %s: expected image format, e.g. WEBP.
+#: includes/class-beyondopt-engine.php:267
+#, php-format
+msgid "The written image is not %s; it is discarded."
+msgstr ""
+
+#: includes/class-beyondopt-engine.php:428
+msgid "GD could not open the image."
+msgstr ""
+
+#: includes/class-beyondopt-engine.php:501
+msgid "GD could not open the original image."
+msgstr ""
+
+#: includes/class-beyondopt-extras.php:321
+msgid "Outside the uploads folder."
+msgstr ""
+
+#: includes/class-beyondopt-extras.php:327
+msgid "Not a valid JPG or PNG."
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: includes/class-beyondopt-htaccess.php:206
+#, php-format
+msgid "HTTP %d: the rule was removed."
+msgstr ""
+
+#: includes/class-beyondopt-optimizer.php:151
+msgid "Already being processed."
+msgstr ""
+
+#: includes/class-beyondopt-optimizer.php:164
+msgid "Not a JPG or PNG."
+msgstr ""
+
+#: includes/class-beyondopt-optimizer.php:169
+msgid "The file does not exist on the server."
+msgstr ""
+
+#: includes/class-beyondopt-optimizer.php:172
+msgid "The file is not inside the uploads folder."
+msgstr ""
+
+#: includes/class-beyondopt-optimizer.php:377
+msgid "The backup could not be saved; the file was not touched."
+msgstr ""
+
+#: includes/class-beyondopt-optimizer.php:381
+msgid "The file could not be replaced."
+msgstr ""
+
+#. translators: %s: comma-separated file names.
+#: includes/class-beyondopt-optimizer.php:527
+#, php-format
+msgid "Could not restore: %s"
+msgstr ""
+
+#. Plugin description (header)
+msgid "Image optimization for PageSpeed without external services: WebP next to every JPG/PNG (media library, sliders and theme images), served without JavaScript, native lazy loading, LCP hints and long browser caching. Originals are never touched by default. Built at Beyond Agency."
+msgstr ""
+
+msgid "Lightweight YouTube videos"
+msgstr ""
+
+msgid "Embedded YouTube videos show their thumbnail with a play button; the player (about 1 MB of JavaScript each) loads only on click. Same size and position on the page."
+msgstr ""
+
+msgid "YouTube video"
+msgstr ""

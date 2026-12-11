@@ -1,0 +1,71 @@
+=== Beyond Optimization ===
+Contributors: rodrigostemann
+Tags: images, webp, optimization, pagespeed, lazy load
+Requires at least: 5.8
+Tested up to: 6.7
+Requires PHP: 7.4
+Stable tag: 2.1.0
+License: GPLv2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+
+WebP next to every JPG/PNG, served without JavaScript, plus native lazy loading, LCP hints and long browser caching. No external services.
+
+== Description ==
+
+Beyond Optimization speeds up image delivery for Google PageSpeed using only your own server:
+
+* A WebP next to every JPG/PNG of the media library, sliders and theme images, generated from the full-resolution original
+* WebP served by rewriting the HTML on the server: one download, no JavaScript, compatible with any page cache or CDN
+* An .htaccess fallback inside uploads for backgrounds declared in CSS files, tested right after it is written
+* Originals never touched by default; an optional mode compresses them too, keeping a backup that can be restored
+* Native lazy loading for images and iframes, and lazy loading for Elementor section backgrounds
+* Optional width/height attributes, LCP image priority and hero background preload
+* One-year browser caching for static files, tested right after it is written
+* Gentle batches for shared hosting, with WP-Cron finishing the job if the tab is closed
+* WP-CLI commands
+
+Built by Rodrigo Stemann at Beyond Agency.
+
+== Installation ==
+
+1. Deactivate any other image optimizer or WebP plugin.
+2. Upload the plugin folder to /wp-content/plugins/ or install the ZIP from Plugins → Add New.
+3. Activate the plugin and open Media → Beyond Optimization.
+
+== Frequently Asked Questions ==
+
+= What happens if I deactivate it? =
+
+By default the original JPG/PNG files are never modified, so the site goes back to them right away. Deactivating from the Plugins screen offers to delete the WebP files, or to restore the originals if the compression mode was used.
+
+= Does it work with Cloudflare or a page cache? =
+
+Yes. The HTML points straight to the WebP file, so it does not depend on the Accept header. Behind Cloudflare, the plugin suggests turning off the .htaccess fallback.
+
+== Changelog ==
+
+= 2.1.0 =
+* Optional lightweight YouTube videos: embedded YouTube iframes show their thumbnail and a play button through srcdoc, and the player loads only on click. The iframe keeps its size, classes and position, so theme CSS still applies.
+
+= 2.0.0 =
+* English base with a bundled Spanish (es_ES) translation, also used on other Spanish locales.
+* New bootstrap class and upgrade routine; working options and the daily cron hook get English names (migrated automatically).
+* WP-CLI commands in English: status, optimize, restore, test.
+* Removing an .htaccess rule now deletes its markers too, so an emptied rule is no longer reported as active.
+* Stored image records, the extras table and the backup folder are unchanged, so existing data keeps working.
+
+= 1.2.0 =
+* One-year browser caching for static files in its own root .htaccess block, with a self-test of the home page and a stylesheet.
+* Optional non-blocking CSS for a list of stylesheets (media="print" + onload, with a noscript fallback).
+
+= 1.1.0 =
+* Images outside the media library (own table, WebP only, source files never touched).
+* Images edited or replaced in WordPress are optimized again automatically.
+* Background processing with WP-Cron and a lock so two batches never overlap.
+* LCP: preload of the first Elementor section background (desktop and mobile) and no high priority for images further down.
+* Exclusions by URL, file name or class.
+* Restoring no longer rewrites the metadata when the plugin never changed the JPG/PNG.
+
+= 1.0.0 =
+* First release: WebP next to the original, generated from the full-resolution image at quality 75; originals untouched by default; deactivation dialog; native lazy loading and background lazy loading.
+* Hardening: forced-format reads with Imagick, format check of every written file, 50-megapixel limit, safe file names, self-tests limited to the site itself, capability and nonce checks on every action.

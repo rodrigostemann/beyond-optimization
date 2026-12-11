@@ -1,0 +1,462 @@
+/**
+ * Beyond Optimization: admin styles. Minimal, using the WordPress admin colors.
+ */
+
+.beyondopt {
+	--bo-ink: #1d2327;
+	--bo-muted: #646970;
+	--bo-line: #e2e4e7;
+	--bo-accent: #2271b1;
+	--bo-ok: #00703c;
+	--bo-bad: #b32d2e;
+	max-width: 760px;
+}
+
+.beyondopt [hidden] {
+	display: none !important; /* WordPress .button overrides the hidden attribute */
+}
+
+.bo-head {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin: 8px 0 16px;
+}
+
+.bo-head h1 {
+	margin: 0;
+	padding: 0;
+}
+
+.bo-chip {
+	padding: 2px 10px;
+	border: 1px solid var(--bo-line);
+	border-radius: 999px;
+	background: #fff;
+	color: var(--bo-muted);
+	font-size: 12px;
+}
+
+.bo-chip-bad {
+	border-color: #f0b8b8;
+	color: var(--bo-bad);
+}
+
+.bo-card {
+	margin: 0 0 12px;
+	border: 1px solid var(--bo-line);
+	border-radius: 10px;
+	background: #fff;
+}
+
+/* --- Main block ---------------------------------------------------------- */
+
+.bo-hero {
+	display: flex;
+	gap: 28px;
+	align-items: center;
+	padding: 28px;
+}
+
+.bo-ring {
+	--p: 0;
+	flex: 0 0 112px;
+	display: grid;
+	place-items: center;
+	width: 112px;
+	height: 112px;
+	border-radius: 50%;
+	background:
+		radial-gradient(closest-side, #fff 82%, transparent 83% 100%),
+		conic-gradient(var(--bo-accent) calc(var(--p) * 1%), #eef0f2 0);
+	transition: background .4s ease;
+}
+
+.bo-ring span {
+	color: var(--bo-ink);
+	font-size: 22px;
+	font-weight: 600;
+	font-variant-numeric: tabular-nums;
+}
+
+.bo-hero-body {
+	flex: 1;
+	min-width: 0;
+}
+
+.bo-big {
+	margin: 0 0 4px;
+	color: var(--bo-ink);
+	font-size: 16px;
+}
+
+.bo-big strong {
+	font-size: 20px;
+	font-variant-numeric: tabular-nums;
+}
+
+.bo-sub {
+	margin: 0 0 18px;
+	color: var(--bo-muted);
+}
+
+.bo-sub strong {
+	color: var(--bo-ok);
+}
+
+.bo-actions {
+	display: flex;
+	gap: 8px;
+	align-items: center;
+}
+
+.beyondopt .button.bo-main {
+	min-height: 40px;
+	padding: 0 22px;
+	border-radius: 8px;
+	font-size: 14px;
+}
+
+.beyondopt .button.bo-ghost {
+	min-height: 40px;
+	border-radius: 8px;
+}
+
+.bo-progress {
+	margin-top: 16px;
+}
+
+.bo-bar {
+	overflow: hidden;
+	height: 6px;
+	border-radius: 999px;
+	background: #eef0f2;
+}
+
+.bo-bar span {
+	display: block;
+	width: 0;
+	height: 100%;
+	border-radius: 999px;
+	background: var(--bo-accent);
+	transition: width .4s ease;
+}
+
+.bo-status {
+	margin: 8px 0 0;
+	color: var(--bo-muted);
+	font-size: 12px;
+}
+
+.bo-muted {
+	color: var(--bo-muted);
+}
+
+.bo-ok {
+	color: var(--bo-ok);
+}
+
+.bo-bad {
+	color: var(--bo-bad);
+	font-weight: 600;
+}
+
+/* --- Notices ------------------------------------------------------------- */
+
+.bo-note,
+.bo-flash {
+	margin: 0 0 12px;
+	padding: 10px 14px;
+	border-left: 3px solid #dba617;
+	border-radius: 6px;
+	background: #fff;
+	box-shadow: 0 0 0 1px var(--bo-line);
+}
+
+.bo-note-error {
+	border-left-color: var(--bo-bad);
+}
+
+.bo-flash {
+	border-left-color: var(--bo-ok);
+}
+
+/* --- Collapsible sections ------------------------------------------------ */
+
+.bo-details > summary {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	padding: 16px 22px;
+	cursor: pointer;
+	list-style: none;
+}
+
+.bo-details > summary::-webkit-details-marker {
+	display: none;
+}
+
+.bo-details > summary::after {
+	content: "";
+	flex: 0 0 8px;
+	width: 8px;
+	height: 8px;
+	margin-left: 4px;
+	border-right: 2px solid var(--bo-muted);
+	border-bottom: 2px solid var(--bo-muted);
+	transform: rotate(45deg) translateY(-2px);
+	transition: transform .2s ease;
+}
+
+.bo-details[open] > summary::after {
+	transform: rotate(-135deg) translateY(-2px);
+}
+
+.bo-summary-title {
+	color: var(--bo-ink);
+	font-size: 14px;
+	font-weight: 600;
+}
+
+.bo-summary-meta {
+	flex: 1;
+	overflow: hidden;
+	color: var(--bo-muted);
+	text-align: right;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.bo-form {
+	padding: 4px 22px 18px;
+	border-top: 1px solid var(--bo-line);
+}
+
+.bo-field {
+	margin: 18px 0;
+}
+
+.bo-field > label {
+	display: flex;
+	justify-content: space-between;
+	max-width: 360px;
+	margin-bottom: 6px;
+	font-weight: 600;
+}
+
+.bo-field output {
+	color: var(--bo-accent);
+	font-variant-numeric: tabular-nums;
+}
+
+.bo-field input[type="range"] {
+	width: 360px;
+	max-width: 100%;
+	accent-color: var(--bo-accent);
+}
+
+.bo-inline {
+	display: flex;
+	gap: 8px;
+	align-items: center;
+	color: var(--bo-muted);
+}
+
+.bo-inline input[type="number"] {
+	width: 90px;
+}
+
+.bo-field textarea {
+	width: 360px;
+	max-width: 100%;
+	font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+	font-size: 12px;
+}
+
+.bo-help {
+	margin: 6px 0 0;
+	color: var(--bo-muted);
+	font-size: 12px;
+}
+
+/* --- Switches ------------------------------------------------------------ */
+
+.bo-toggle {
+	display: flex;
+	gap: 12px;
+	align-items: flex-start;
+	margin: 14px 0;
+	cursor: pointer;
+}
+
+.bo-toggle input {
+	position: absolute;
+	opacity: 0;
+	pointer-events: none;
+}
+
+.bo-switch {
+	position: relative;
+	flex: 0 0 34px;
+	width: 34px;
+	height: 20px;
+	margin-top: 1px;
+	border-radius: 999px;
+	background: #c3c4c7;
+	transition: background .2s ease;
+}
+
+.bo-switch::after {
+	content: "";
+	position: absolute;
+	top: 3px;
+	left: 3px;
+	width: 14px;
+	height: 14px;
+	border-radius: 50%;
+	background: #fff;
+	transition: transform .2s ease;
+}
+
+.bo-toggle input:checked + .bo-switch {
+	background: var(--bo-accent);
+}
+
+.bo-toggle input:checked + .bo-switch::after {
+	transform: translateX(14px);
+}
+
+.bo-toggle input:focus-visible + .bo-switch {
+	box-shadow: 0 0 0 2px #fff, 0 0 0 4px var(--bo-accent);
+}
+
+.bo-toggle-text {
+	color: var(--bo-ink);
+}
+
+.bo-toggle-text small {
+	display: block;
+	margin-top: 2px;
+	color: var(--bo-muted);
+	font-size: 12px;
+}
+
+.bo-more {
+	margin: 8px 0 4px;
+}
+
+.bo-more > summary {
+	display: inline-block;
+	color: var(--bo-accent);
+	cursor: pointer;
+}
+
+.bo-more[open] > summary {
+	margin-bottom: 4px;
+}
+
+.beyondopt .button.bo-danger {
+	border-color: var(--bo-bad);
+	color: var(--bo-bad);
+}
+
+.beyondopt .button.bo-danger:hover {
+	background: #fcf0f1;
+}
+
+/* --- Media library ------------------------------------------------------- */
+
+.fixed .column-beyondopt {
+	width: 130px;
+}
+
+@media (max-width: 600px) {
+	.bo-hero {
+		flex-direction: column;
+		align-items: flex-start;
+	}
+
+	.bo-summary-meta {
+		display: none;
+	}
+}
+
+/* --- Deactivation dialog (Plugins screen) -------------------------------- */
+
+.bo-modal-overlay {
+	position: fixed;
+	inset: 0;
+	z-index: 100000;
+	display: grid;
+	place-items: center;
+	padding: 20px;
+	background: rgba(29, 35, 39, .45);
+}
+
+.bo-modal {
+	width: 100%;
+	max-width: 460px;
+	padding: 26px 28px 22px;
+	border-radius: 12px;
+	background: #fff;
+	box-shadow: 0 20px 50px rgba(0, 0, 0, .2);
+	color: #3c434a;
+}
+
+.bo-modal h2 {
+	margin: 0 0 8px;
+	color: #1d2327;
+	font-size: 18px;
+}
+
+.bo-modal p {
+	margin: 0 0 18px;
+	font-size: 13px;
+	line-height: 1.55;
+}
+
+.bo-modal-actions {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+.bo-modal-actions[hidden] {
+	display: none;
+}
+
+.bo-modal .button {
+	justify-content: center;
+	min-height: 38px;
+	border-radius: 8px;
+	text-align: center;
+}
+
+.bo-modal .button.bo-link {
+	border-color: transparent;
+	background: none;
+	color: #646970;
+}
+
+.bo-modal .bo-bar {
+	overflow: hidden;
+	height: 6px;
+	margin: 4px 0 10px;
+	border-radius: 999px;
+	background: #eef0f2;
+}
+
+.bo-modal .bo-bar span {
+	display: block;
+	width: 0;
+	height: 100%;
+	background: #2271b1;
+	transition: width .4s ease;
+}
+
+.bo-modal .bo-status {
+	margin: 0;
+	color: #646970;
+	font-size: 12px;
+}
