@@ -4,7 +4,7 @@ Tags: images, webp, optimization, pagespeed, lazy load
 Requires at least: 5.8
 Tested up to: 6.7
 Requires PHP: 7.4
-Stable tag: 2.3.1
+Stable tag: 2.3.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -51,6 +51,9 @@ No. When one of them already handles a feature that this plugin also offers, thi
 Yes. The HTML points straight to the WebP file, so it does not depend on the Accept header. Behind Cloudflare, the plugin suggests turning off the .htaccess fallback.
 
 == Changelog ==
+
+= 2.3.2 =
+* Frosted glass header: translucent cards over solid violet shapes, still without gradients.
 
 = 2.3.1 =
 * Admin screen in the Beyond Agency violet (solid colors, no gradients).

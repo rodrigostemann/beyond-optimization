@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Beyond Optimization 2.3.1\n"
+"Project-Id-Version: Beyond Optimization 2.3.2\n"
 "Report-Msgid-Bugs-To: https://www.beyondagency.cl\n"
 "POT-Creation-Date: 2026-12-12 00:00+0000\n"
 "PO-Revision-Date: 2026-12-12 00:00+0000\n"
