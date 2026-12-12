@@ -75,17 +75,12 @@ class BeyondOpt_Conflicts {
 		}
 
 		// Another lazy loader: keep only one. JavaScript lazy loading delays the main image.
+		// LiteSpeed Cache and WP Rocket are not listed here: when they lazy-load, this plugin's own
+		// lazy loading steps aside (BeyondOpt_Overlap), so the two never run together.
 		if ( BeyondOpt_Settings::get( 'lazy' ) ) {
 			$lazy = array();
-			if ( is_plugin_active( 'litespeed-cache/litespeed-cache.php' ) && get_option( 'litespeed.conf.media-lazy' ) ) {
-				$lazy[] = __( 'LiteSpeed Cache (Media optimization → Lazy load images)', 'beyond-optimization' );
-			}
 			if ( is_plugin_active( 'ewww-image-optimizer/ewww-image-optimizer.php' ) && get_option( 'ewww_image_optimizer_lazy_load' ) ) {
 				$lazy[] = 'EWWW (Lazy Load)';
-			}
-			$rocket = get_option( 'wp_rocket_settings' );
-			if ( is_plugin_active( 'wp-rocket/wp-rocket.php' ) && is_array( $rocket ) && ! empty( $rocket['lazyload'] ) ) {
-				$lazy[] = __( 'WP Rocket (LazyLoad for images)', 'beyond-optimization' );
 			}
 			foreach ( array( 'rocket-lazy-load/rocket-lazy-load.php' => 'Lazy Load by WP Rocket', 'a3-lazy-load/a3-lazy-load.php' => 'a3 Lazy Load', 'lazy-load/lazy-load.php' => 'Lazy Load' ) as $file => $name ) {
 				if ( is_plugin_active( $file ) ) {
@@ -93,9 +88,6 @@ class BeyondOpt_Conflicts {
 				}
 			}
 			if ( BeyondOpt_Settings::get( 'lazy_bg' ) ) {
-				if ( is_array( $rocket ) && ! empty( $rocket['lazyload_css_bg_img'] ) && is_plugin_active( 'wp-rocket/wp-rocket.php' ) ) {
-					$lazy[] = __( 'WP Rocket (LazyLoad for CSS background images)', 'beyond-optimization' );
-				}
 				if ( 'active' === get_option( 'elementor_experiment-e_lazyload' ) ) {
 					$lazy[] = __( 'Elementor (Lazy Load Background Images, in Elementor → Settings → Features)', 'beyond-optimization' );
 				}

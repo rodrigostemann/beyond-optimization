@@ -17,6 +17,9 @@ if ( ! defined( 'ABSPATH' ) ) {
 class BeyondOpt_Admin {
 
 	const SLUG = 'beyond-optimization';
+
+	/** @var array Features another plugin handles: [ setting key => plugin name ]. */
+	private static $handled = array();
 	const CAP  = 'manage_options';
 
 	public static function init() {
@@ -135,7 +138,9 @@ class BeyondOpt_Admin {
 		if ( ! current_user_can( self::CAP ) ) {
 			return;
 		}
-		$s = BeyondOpt_Settings::get();
+		$s       = BeyondOpt_Settings::get_saved();
+		$handled = BeyondOpt_Overlap::handled();
+		self::$handled = $handled;
 		BeyondOpt_Extras::scan( false, 8 ); // At most once an hour: counts the images outside the library.
 		$st       = BeyondOpt_Batch::stats();
 		$notes    = BeyondOpt_Conflicts::detect();
@@ -150,7 +155,7 @@ class BeyondOpt_Admin {
 		$boosts = array( 'serve_webp', 'lazy', 'lazy_bg', 'lcp', 'add_dimensions', 'yt_facade', 'maps_facade', 'font_swap', 'no_emoji', 'no_embeds', 'no_jquery_migrate', 'no_dashicons', 'css_async', 'cache_static' );
 		$active = 0;
 		foreach ( $boosts as $key ) {
-			$active += empty( $s[ $key ] ) ? 0 : 1;
+			$active += ( empty( $s[ $key ] ) || isset( $handled[ $key ] ) ) ? 0 : 1;
 		}
 		$saved_bytes = max( 0, $st['before'] - $st['after'] );
 		?>
@@ -505,16 +510,31 @@ class BeyondOpt_Admin {
 	 * @param string $badge Optional status badge HTML (already escaped).
 	 */
 	private static function toggle( $key, $icon, $label, $help, $s, $tag = '', $extra = '', $wide = false, $badge = '' ) {
-		$on = ! empty( $s[ $key ] );
+		$on    = ! empty( $s[ $key ] );
+		$other = isset( self::$handled[ $key ] ) ? self::$handled[ $key ] : '';
 		?>
-		<div class="bo-card bo-setting<?php echo $on ? ' is-on' : ''; ?><?php echo $wide ? ' bo-span-2' : ''; ?>">
+		<div class="bo-card bo-setting<?php echo $on && '' === $other ? ' is-on' : ''; ?><?php echo '' !== $other ? ' is-handled' : ''; ?><?php echo $wide ? ' bo-span-2' : ''; ?>">
 			<label class="bo-card-head bo-toggle">
 				<span class="bo-icon"><?php echo self::icon( $icon ); // phpcs:ignore WordPress.Security.EscapeOutput ?></span>
 				<span class="bo-card-title"><?php echo esc_html( $label ); ?><?php if ( '' !== $tag ) : ?> <span class="bo-badge bo-badge-new"><?php echo esc_html( $tag ); ?></span><?php endif; ?></span>
-				<input type="checkbox" name="s[<?php echo esc_attr( $key ); ?>]" value="1" <?php checked( $on ); ?>>
+				<?php if ( '' !== $other ) : ?>
+					<?php // The switch is locked; the saved value travels in a hidden field so it comes back if the other plugin turns it off. ?>
+					<input type="hidden" name="s[<?php echo esc_attr( $key ); ?>]" value="<?php echo $on ? '1' : '0'; ?>">
+					<input type="checkbox" disabled aria-describedby="bo-handled-<?php echo esc_attr( $key ); ?>">
+				<?php else : ?>
+					<input type="checkbox" name="s[<?php echo esc_attr( $key ); ?>]" value="1" <?php checked( $on ); ?>>
+				<?php endif; ?>
 				<span class="bo-switch" aria-hidden="true"></span>
 			</label>
 			<p class="bo-help"><?php echo esc_html( $help ); ?></p>
+			<?php if ( '' !== $other ) : ?>
+				<span class="bo-badge bo-badge-handled" id="bo-handled-<?php echo esc_attr( $key ); ?>"><i></i>
+					<?php
+					/* translators: %s: plugin name (LiteSpeed Cache or WP Rocket). */
+					echo esc_html( sprintf( __( '%s already does this, so this switch is paused. Turn it off there to use this one instead.', 'beyond-optimization' ), $other ) );
+					?>
+				</span>
+			<?php endif; ?>
 			<?php echo $badge; // phpcs:ignore WordPress.Security.EscapeOutput ?>
 			<?php echo $extra; // phpcs:ignore WordPress.Security.EscapeOutput ?>
 		</div>

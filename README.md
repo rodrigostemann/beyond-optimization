@@ -31,6 +31,8 @@ The *Analysis* tab opens any page of the site in a frame (mobile or desktop widt
 
 Batches run from the browser one request at a time, about 15 seconds each with a pause in between, so shared hosts don't hit a firewall rate limit. If the tab is closed, WP-Cron finishes the job every 5 minutes, and a database lock stops two batches from overlapping.
 
+When LiteSpeed Cache or WP Rocket is active and already handles lazy loading, image dimensions, lightweight YouTube, font display, emoji removal, non-blocking CSS or browser caching, the plugin leaves that feature to them: its own version is not applied and the settings card says which plugin is doing it. The saved value is kept, so turning the feature off in the other plugin brings this one back.
+
 The plugin warns about other optimizers, LiteSpeed Cache image features, duplicate lazy loaders and Cloudflare in front of the `.htaccess` fallback.
 
 The interface is in English, with a bundled Spanish (`es_ES`) translation that is also used on other Spanish locales (`es_CL`, `es_MX`, …).
@@ -78,6 +80,7 @@ beyond-optimization.php                 Plugin header and bootstrap
 includes/
   class-beyondopt-plugin.php            Lifecycle: translations, activation, upgrades
   class-beyondopt-settings.php          Defaults and sanitizing
+  class-beyondopt-overlap.php           Features LiteSpeed Cache or WP Rocket already handle
   class-beyondopt-engine.php            Imagick/GD processing of one file into temporary files
   class-beyondopt-optimizer.php         Media library: optimize, back up, restore, stats
   class-beyondopt-extras.php            Images outside the media library

@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Beyond Optimization 2.2.1\n"
+"Project-Id-Version: Beyond Optimization 2.3.0\n"
 "Report-Msgid-Bugs-To: https://www.beyondagency.cl\n"
-"POT-Creation-Date: 2026-12-12 11:49-0300\n"
+"POT-Creation-Date: 2026-12-12 00:00+0000\n"
 "PO-Revision-Date: 2026-12-12 00:00+0000\n"
 "Last-Translator: Rodrigo Stemann\n"
 "Language-Team: Spanish (Spain)\n"
@@ -74,6 +74,9 @@ msgstr "Restaurando…"
 
 msgid "Pausing when the current batch ends…"
 msgstr "Pausando al terminar el lote actual…"
+
+msgid "Saving…"
+msgstr "Guardando…"
 
 msgid "Enter the address of a page on this site."
 msgstr "Escribe la dirección de una página de este sitio."
@@ -432,6 +435,10 @@ msgstr "Volver a los originales en todas"
 msgid "Remove the optimization from all images"
 msgstr "Quitar la optimización de todas"
 
+#, php-format
+msgid "%s already does this, so this switch is paused. Turn it off there to use this one instead."
+msgstr "%s ya lo hace, así que este interruptor queda en pausa. Apágalo allá para usar este en su lugar."
+
 msgid "Tested: it works."
 msgstr "Probado: funciona."
 
@@ -627,15 +634,6 @@ msgstr "el reemplazo por WebP"
 msgid "LiteSpeed Cache has %s turned on. Turn it off in LiteSpeed Cache → Image Optimization."
 msgstr "LiteSpeed Cache tiene encendida %s. Apágalo en LiteSpeed Cache → Optimización de imágenes."
 
-msgid "LiteSpeed Cache (Media optimization → Lazy load images)"
-msgstr "LiteSpeed Cache (Optimización de medios → Carga diferida de imágenes)"
-
-msgid "WP Rocket (LazyLoad for images)"
-msgstr "WP Rocket (LazyLoad de imágenes)"
-
-msgid "WP Rocket (LazyLoad for CSS background images)"
-msgstr "WP Rocket (LazyLoad de imágenes de fondo en CSS)"
-
 msgid "Elementor (Lazy Load Background Images, in Elementor → Settings → Features)"
 msgstr "Elementor (Lazy Load Background Images, en Elementor → Ajustes → Funciones)"
 
@@ -734,6 +732,3 @@ msgstr "Video de YouTube"
 
 msgid "Show map"
 msgstr "Ver mapa"
-
-msgid "Saving…"
-msgstr "Guardando…"

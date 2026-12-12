@@ -4,7 +4,7 @@ Tags: images, webp, optimization, pagespeed, lazy load
 Requires at least: 5.8
 Tested up to: 6.7
 Requires PHP: 7.4
-Stable tag: 2.2.1
+Stable tag: 2.3.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -42,11 +42,19 @@ Built by Rodrigo Stemann at Beyond Agency.
 
 By default the original JPG/PNG files are never modified, so the site goes back to them right away. Deactivating from the Plugins screen offers to delete the WebP files, or to restore the originals if the compression mode was used.
 
+= Does it clash with LiteSpeed Cache or WP Rocket? =
+
+No. When one of them already handles a feature that this plugin also offers, this plugin leaves it to them and shows it on the settings card. Lightweight Google Maps, the clean-up switches, the WebP generation and the page check have no equivalent there and keep working.
+
 = Does it work with Cloudflare or a page cache? =
 
 Yes. The HTML points straight to the WebP file, so it does not depend on the Accept header. Behind Cloudflare, the plugin suggests turning off the .htaccess fallback.
 
 == Changelog ==
+
+= 2.3.0 =
+* Works alongside LiteSpeed Cache and WP Rocket: when one of them already handles lazy loading, image dimensions, lightweight YouTube, font display, emoji removal, non-blocking CSS or browser caching, this plugin's version of that feature steps aside and its card says which plugin is doing it. The saved value is kept and comes back if the feature is turned off in the other plugin.
+* Flat colors in the admin screen.
 
 = 2.2.1 =
 * The Save button shows a spinner and locks while the settings are saved, so it cannot be pressed twice.

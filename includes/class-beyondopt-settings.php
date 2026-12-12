@@ -48,17 +48,30 @@ class BeyondOpt_Settings {
 	}
 
 	/**
-	 * Current settings, filled in with the defaults.
+	 * Settings in effect, filled in with the defaults. Features that LiteSpeed Cache or WP Rocket
+	 * already handle on this site are reported as off (see BeyondOpt_Overlap).
 	 */
 	public static function get( $key = null ) {
-		$saved    = get_option( BEYONDOPT_OPTION, array() );
-		$settings = wp_parse_args( is_array( $saved ) ? $saved : array(), self::defaults() );
+		$settings = self::get_saved();
+		foreach ( BeyondOpt_Overlap::handled() as $handled => $plugin ) {
+			if ( isset( $settings[ $handled ] ) ) {
+				$settings[ $handled ] = 0;
+			}
+		}
 
 		if ( null === $key ) {
 			return $settings;
 		}
 
 		return isset( $settings[ $key ] ) ? $settings[ $key ] : null;
+	}
+
+	/**
+	 * Settings as saved, filled in with the defaults, without the overlap check. For the admin form.
+	 */
+	public static function get_saved() {
+		$saved = get_option( BEYONDOPT_OPTION, array() );
+		return wp_parse_args( is_array( $saved ) ? $saved : array(), self::defaults() );
 	}
 
 	/**
