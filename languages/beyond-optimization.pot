@@ -2,7 +2,7 @@
 # This file is distributed under the GPL-2.0-or-later license.
 msgid ""
 msgstr ""
-"Project-Id-Version: Beyond Optimization 2.3.0\n"
+"Project-Id-Version: Beyond Optimization 2.3.1\n"
 "Report-Msgid-Bugs-To: https://www.beyondagency.cl\n"
 "POT-Creation-Date: 2026-12-12 00:00+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"

@@ -4,7 +4,7 @@ Tags: images, webp, optimization, pagespeed, lazy load
 Requires at least: 5.8
 Tested up to: 6.7
 Requires PHP: 7.4
-Stable tag: 2.3.0
+Stable tag: 2.3.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -51,6 +51,10 @@ No. When one of them already handles a feature that this plugin also offers, thi
 Yes. The HTML points straight to the WebP file, so it does not depend on the Accept header. Behind Cloudflare, the plugin suggests turning off the .htaccess fallback.
 
 == Changelog ==
+
+= 2.3.1 =
+* Admin screen in the Beyond Agency violet (solid colors, no gradients).
+* Fix: the paused switch of a card handled by another plugin showed on top of its icon.
 
 = 2.3.0 =
 * Works alongside LiteSpeed Cache and WP Rocket: when one of them already handles lazy loading, image dimensions, lightweight YouTube, font display, emoji removal, non-blocking CSS or browser caching, this plugin's version of that feature steps aside and its card says which plugin is doing it. The saved value is kept and comes back if the feature is turned off in the other plugin.

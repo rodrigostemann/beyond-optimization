@@ -1,9 +1,9 @@
 /**
  * Beyond Optimization: admin styles.
  *
- * Flat colors: a dark header with translucent cards on top, the rest of the screen light so
- * it sits well inside the WordPress admin. Green marks what is on. System fonts only (no
- * external requests).
+ * Flat colors, no gradients: a solid violet header (the Beyond Agency color) with white cards
+ * on top, the rest of the screen light so it sits well inside the WordPress admin. Violet
+ * marks what is on. System fonts only (no external requests).
  */
 
 .beyondopt {
@@ -13,8 +13,12 @@
 	--bo-line: #e4e4e7;
 	--bo-soft: #fafafa;
 	--bo-dark: #1c1c1f;
-	--bo-on: #34c759;
-	--bo-on-dark: #15803d;
+	--bo-brand: #6e5cf6;
+	--bo-brand-dark: #5a48e0;
+	--bo-brand-soft: #efedff;
+	--bo-brand-line: #d9d4ff;
+	--bo-on: var(--bo-brand);
+	--bo-on-dark: var(--bo-brand-dark);
 	--bo-ok: #15803d;
 	--bo-warn: #d97706;
 	--bo-bad: #dc2626;
@@ -38,7 +42,7 @@
 .bo-hero {
 	padding: 24px;
 	border-radius: 20px;
-	background: var(--bo-dark);
+	background: var(--bo-brand);
 	color: #fff;
 }
 
@@ -62,8 +66,8 @@
 	width: 40px;
 	height: 40px;
 	border-radius: 12px;
-	background: var(--bo-on);
-	color: #fff;
+	background: #fff;
+	color: var(--bo-brand);
 }
 
 .bo-logo svg {
@@ -85,18 +89,18 @@
 .bo-version,
 .bo-engine {
 	padding: 4px 11px;
-	border: 1px solid rgba(255, 255, 255, .14);
+	border: 1px solid rgba(255, 255, 255, .3);
 	border-radius: 999px;
-	background: rgba(255, 255, 255, .06);
-	color: rgba(255, 255, 255, .8);
+	background: rgba(255, 255, 255, .16);
+	color: #fff;
 	font-size: 12px;
 	font-weight: 500;
 }
 
 .bo-engine-bad {
-	border-color: rgba(248, 113, 113, .5);
-	background: rgba(220, 38, 38, .2);
-	color: #fecaca;
+	border-color: #fecaca;
+	background: #dc2626;
+	color: #fff;
 }
 
 .bo-hero-grid {
@@ -106,9 +110,10 @@
 }
 
 .bo-glass {
-	border: 1px solid rgba(255, 255, 255, .1);
+	border: 1px solid #fff;
 	border-radius: var(--bo-radius);
-	background: rgba(255, 255, 255, .05);
+	background: #fff;
+	box-shadow: 0 6px 20px -10px rgba(40, 20, 120, .45);
 }
 
 .bo-main-card {
@@ -127,7 +132,7 @@
 	width: 128px;
 	height: 128px;
 	border-radius: 50%;
-	background: conic-gradient(var(--bo-on) calc(var(--p) * 1%), rgba(255, 255, 255, .1) 0);
+	background: conic-gradient(var(--bo-brand) calc(var(--p) * 1%), #ece9ff 0);
 	transition: background .5s ease;
 }
 
@@ -136,12 +141,12 @@
 	position: absolute;
 	inset: 11px;
 	border-radius: 50%;
-	background: var(--bo-dark);
+	background: #fff;
 }
 
 .bo-ring span {
 	position: relative;
-	color: #fff;
+	color: var(--bo-ink);
 	font-size: 28px;
 	font-weight: 700;
 	font-variant-numeric: tabular-nums;
@@ -155,34 +160,34 @@
 
 .bo-big {
 	margin: 0 0 6px;
-	color: rgba(255, 255, 255, .85);
+	color: var(--bo-text);
 	font-size: 16px;
 }
 
 .bo-big strong {
-	color: #fff;
+	color: var(--bo-ink);
 	font-size: 26px;
 	font-weight: 700;
 }
 
 .bo-sub {
 	margin: 0 0 4px;
-	color: rgba(255, 255, 255, .8);
+	color: var(--bo-text);
 	font-size: 13px;
 }
 
 .bo-sub strong {
-	color: #4ade80;
+	color: #16a34a;
 }
 
 .bo-faint {
 	margin: 4px 0 0;
-	color: rgba(255, 255, 255, .62);
+	color: var(--bo-muted);
 	font-size: 12px;
 }
 
 .bo-faint a {
-	color: #fff;
+	color: var(--bo-brand);
 }
 
 .bo-actions {
@@ -200,7 +205,7 @@
 	overflow: hidden;
 	height: 8px;
 	border-radius: 999px;
-	background: rgba(255, 255, 255, .12);
+	background: #ece9ff;
 }
 
 .bo-bar span {
@@ -208,13 +213,13 @@
 	width: 0;
 	height: 100%;
 	border-radius: inherit;
-	background: var(--bo-on);
+	background: var(--bo-brand);
 	transition: width .4s ease;
 }
 
 .bo-hero .bo-status {
 	margin: 8px 0 0;
-	color: rgba(255, 255, 255, .8);
+	color: var(--bo-text);
 	font-size: 12px;
 }
 
@@ -233,7 +238,7 @@
 }
 
 .bo-tile:hover {
-	background: rgba(255, 255, 255, .08);
+	box-shadow: 0 10px 24px -10px rgba(40, 20, 120, .55);
 }
 
 .bo-tile-icon {
@@ -243,8 +248,8 @@
 	height: 32px;
 	margin-bottom: 8px;
 	border-radius: 10px;
-	background: rgba(255, 255, 255, .08);
-	color: rgba(255, 255, 255, .85);
+	background: var(--bo-brand-soft);
+	color: var(--bo-brand);
 }
 
 .bo-tile-icon svg {
@@ -253,12 +258,12 @@
 }
 
 .bo-tile-label {
-	color: rgba(255, 255, 255, .7);
+	color: var(--bo-muted);
 	font-size: 12px;
 }
 
 .bo-tile-value {
-	color: #fff;
+	color: var(--bo-ink);
 	font-size: 22px;
 	font-weight: 700;
 	font-variant-numeric: tabular-nums;
@@ -266,7 +271,7 @@
 }
 
 .bo-tile-foot {
-	color: rgba(255, 255, 255, .58);
+	color: #a1a1aa;
 	font-size: 11px;
 }
 
@@ -300,31 +305,22 @@
 }
 
 .bo-btn-primary {
-	background: var(--bo-ink);
+	background: var(--bo-brand);
 	color: #fff;
 }
 
 .bo-btn-primary:not(:disabled):hover {
-	background: #3f3f46;
+	background: var(--bo-brand-dark);
 }
 
-.bo-hero .bo-btn-primary {
+.bo-btn-glass {
+	border-color: #d4d4d8;
 	background: #fff;
 	color: var(--bo-ink);
 }
 
-.bo-hero .bo-btn-primary:not(:disabled):hover {
-	background: #e4e4e7;
-}
-
-.bo-btn-glass {
-	border-color: rgba(255, 255, 255, .25);
-	background: transparent;
-	color: #fff;
-}
-
 .bo-btn-glass:hover {
-	background: rgba(255, 255, 255, .08);
+	background: #f4f4f5;
 }
 
 .bo-btn-danger {
@@ -431,7 +427,7 @@
 
 .bo-tab[aria-selected="true"] {
 	background: #fff;
-	color: var(--bo-ink);
+	color: var(--bo-brand);
 	box-shadow: 0 1px 3px rgba(0, 0, 0, .1);
 }
 
@@ -524,12 +520,12 @@
 }
 
 .bo-setting.is-on {
-	border-color: #bbf7d0;
+	border-color: var(--bo-brand-line);
 }
 
 .bo-setting.is-on .bo-icon {
-	background: #dcfce7;
-	color: var(--bo-on-dark);
+	background: var(--bo-brand-soft);
+	color: var(--bo-brand);
 }
 
 .bo-setting.is-handled .bo-switch {
@@ -548,7 +544,7 @@
 
 .bo-toggle input {
 	position: absolute;
-	opacity: 0;
+	opacity: 0 !important; /* WordPress shows disabled checkboxes at .7 */
 	pointer-events: none;
 }
 
