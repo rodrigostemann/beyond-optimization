@@ -4,7 +4,7 @@ Tags: images, webp, optimization, pagespeed, lazy load
 Requires at least: 5.8
 Tested up to: 6.7
 Requires PHP: 7.4
-Stable tag: 2.2.0
+Stable tag: 2.2.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -47,6 +47,9 @@ By default the original JPG/PNG files are never modified, so the site goes back 
 Yes. The HTML points straight to the WebP file, so it does not depend on the Accept header. Behind Cloudflare, the plugin suggests turning off the .htaccess fallback.
 
 == Changelog ==
+
+= 2.2.1 =
+* The Save button shows a spinner and locks while the settings are saved, so it cannot be pressed twice.
 
 = 2.2.0 =
 * New admin screen: header with savings, optimized images, active speed features and the state of the originals; settings in tabs (Images, Loading, Clean-up, Server, Analysis, Originals) as cards with live on/off state and test badges.

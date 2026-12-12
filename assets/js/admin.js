@@ -97,6 +97,40 @@
 		openTab( ( window.location.hash || '#images' ).slice( 1 ) );
 	}
 
+	// Save: the button turns into a spinner and locks, so it cannot be pressed twice while the
+	// server saves and clears the site cache (it can take a few seconds).
+	var form = $( 'bo-form' );
+	if ( form ) {
+		var saveBtn = form.querySelector( 'button[type="submit"]' );
+		var saveLabel = saveBtn ? saveBtn.textContent : '';
+		form.addEventListener( 'submit', function ( e ) {
+			if ( form.classList.contains( 'is-saving' ) ) {
+				e.preventDefault();
+				return;
+			}
+			form.classList.add( 'is-saving' );
+			if ( saveBtn ) {
+				// Disabled on the next tick so the form still submits normally.
+				window.setTimeout( function () {
+					saveBtn.disabled = true;
+					saveBtn.classList.add( 'is-loading' );
+					saveBtn.setAttribute( 'aria-busy', 'true' );
+					saveBtn.textContent = t( 'saving_settings', 'Saving…' );
+				}, 0 );
+			}
+		} );
+		// Coming back with the browser's Back button restores the page from memory: unlock it.
+		window.addEventListener( 'pageshow', function () {
+			form.classList.remove( 'is-saving' );
+			if ( saveBtn ) {
+				saveBtn.disabled = false;
+				saveBtn.classList.remove( 'is-loading' );
+				saveBtn.removeAttribute( 'aria-busy' );
+				saveBtn.textContent = saveLabel;
+			}
+		} );
+	}
+
 	function errorsText() {
 		return errors ? t( 'with_errors', ' · %d with errors', errors ) : '';
 	}

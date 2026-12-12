@@ -367,6 +367,28 @@
 	background: #fef2f2;
 }
 
+.bo-btn.is-loading,
+.bo-btn.is-loading:disabled {
+	cursor: progress;
+	opacity: .85;
+}
+
+.bo-btn.is-loading::before {
+	content: "";
+	width: 15px;
+	height: 15px;
+	border: 2px solid rgba(255, 255, 255, .45);
+	border-top-color: #fff;
+	border-radius: 50%;
+	animation: bo-spin .7s linear infinite;
+}
+
+@keyframes bo-spin {
+	to {
+		transform: rotate(360deg);
+	}
+}
+
 /* Notices */
 
 .bo-note,
@@ -971,6 +993,12 @@
 	.beyondopt *::before,
 	.beyondopt *::after {
 		transition: none !important;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.bo-btn.is-loading::before {
+		animation-duration: 1.6s;
 	}
 }
 

@@ -105,6 +105,7 @@ class BeyondOpt_Admin {
 			'starting'        => __( 'Starting…', 'beyond-optimization' ),
 			'restoring'       => __( 'Restoring…', 'beyond-optimization' ),
 			'pausing'         => __( 'Pausing when the current batch ends…', 'beyond-optimization' ),
+			'saving_settings' => __( 'Saving…', 'beyond-optimization' ),
 			'scan_bad_url'    => __( 'Enter the address of a page on this site.', 'beyond-optimization' ),
 			'scan_loading'    => __( 'Opening the page…', 'beyond-optimization' ),
 			'scan_scrolling'  => __( 'Scrolling through the page so every image loads…', 'beyond-optimization' ),

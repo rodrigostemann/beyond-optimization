@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Beyond Optimization 2.2.0\n"
+"Project-Id-Version: Beyond Optimization 2.2.1\n"
 "Report-Msgid-Bugs-To: https://www.beyondagency.cl\n"
 "POT-Creation-Date: 2026-12-12 11:49-0300\n"
 "PO-Revision-Date: 2026-12-12 00:00+0000\n"
@@ -734,3 +734,6 @@ msgstr "Video de YouTube"
 
 msgid "Show map"
 msgstr "Ver mapa"
+
+msgid "Saving…"
+msgstr "Guardando…"
