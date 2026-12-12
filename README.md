@@ -1,6 +1,6 @@
 # Beyond Optimization
 
-A WordPress image optimizer built for Google PageSpeed. Everything runs on your own server, with no external service and no account. It creates a WebP next to every JPG/PNG and serves it without JavaScript. It also adds native lazy loading, LCP hints and long browser caching. By default it never modifies your original images.
+A WordPress image optimizer built for Google PageSpeed. Everything runs on your own server, with no external service and no account. It creates a WebP next to every JPG/PNG and serves it without JavaScript. It also adds native lazy loading, LCP hints, lightweight YouTube and Google Maps embeds, font and WordPress clean-up, and long browser caching. By default it never modifies your original images.
 
 Built and maintained by Rodrigo Stemann at [Beyond Agency](https://www.beyondagency.cl), where it runs on client sites in production.
 
@@ -23,6 +23,11 @@ Images outside the media library, such as Slider Revolution files and theme-gene
 - A one-year `Cache-Control` for static files, for hosts that send a short `max-age`. It goes in its own block of the root `.htaccess`, and the home page is tested right away. On a 500 error the block removes itself.
 - Optional lightweight YouTube videos: embedded YouTube iframes show their thumbnail and a play button (via `srcdoc`), and the player loads only on click. The iframe keeps its size and classes.
 - Optional non-blocking CSS: stylesheets you list (Font Awesome, for example) load with `media="print"` and switch to `all` once they arrive.
+- Optional lightweight Google Maps: embedded maps show a placeholder drawn with CSS (Google gives no thumbnail without an API key), and the real map loads in the same iframe on click.
+- Optional font fix: Google Fonts URLs get `display=swap`, inline `@font-face` rules without `font-display` get `swap`, and a preconnect to `fonts.gstatic.com` is added. Text shows right away instead of staying invisible while the font downloads.
+- Optional front-end clean-up, one switch each: the emoji script and styles, oEmbed discovery and `wp-embed`, jQuery Migrate, and Dashicons for visitors who are not logged in. The admin is never affected.
+
+The *Analysis* tab opens any page of the site in a frame (mobile or desktop width), scrolls it so lazy images load, and lists the images whose file is much wider than the space they take on screen, with an estimate of the bytes that could be saved. It is the "Properly size images" audit from PageSpeed, run locally. It only reads the page.
 
 Batches run from the browser one request at a time, about 15 seconds each with a pause in between, so shared hosts don't hit a firewall rate limit. If the tab is closed, WP-Cron finishes the job every 5 minutes, and a database lock stops two batches from overlapping.
 
@@ -77,9 +82,10 @@ includes/
   class-beyondopt-optimizer.php         Media library: optimize, back up, restore, stats
   class-beyondopt-extras.php            Images outside the media library
   class-beyondopt-batch.php             Batches, background job and lock
-  class-beyondopt-rewriter.php          HTML rewriting: WebP, lazy loading, LCP, YouTube facades, non-blocking CSS
+  class-beyondopt-rewriter.php          HTML rewriting: WebP, lazy loading, LCP, YouTube and Maps facades, fonts, non-blocking CSS
   class-beyondopt-htaccess.php          uploads/.htaccess fallback and its self-test
   class-beyondopt-cache.php             Root .htaccess browser cache and its self-test
+  class-beyondopt-cleanup.php           Front-end clean-up (emoji, embeds, jQuery Migrate, Dashicons)
   class-beyondopt-conflicts.php         Conflicting plugins and settings
   class-beyondopt-admin.php             Admin screen, media library column, AJAX
   class-beyondopt-cli.php               WP-CLI commands

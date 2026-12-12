@@ -52,6 +52,7 @@ class BeyondOpt_Plugin {
 		BeyondOpt_Rewriter::init();
 		BeyondOpt_Htaccess::init();
 		BeyondOpt_Cache::init();
+		BeyondOpt_Cleanup::init();
 
 		if ( is_admin() ) {
 			BeyondOpt_Admin::init();

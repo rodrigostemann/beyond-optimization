@@ -1,8 +1,9 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Beyond Optimization 2.1.0\n"
+"Project-Id-Version: Beyond Optimization 2.2.0\n"
 "Report-Msgid-Bugs-To: https://www.beyondagency.cl\n"
-"PO-Revision-Date: 2026-12-10 00:00+0000\n"
+"POT-Creation-Date: 2026-12-12 11:49-0300\n"
+"PO-Revision-Date: 2026-12-12 00:00+0000\n"
 "Last-Translator: Rodrigo Stemann\n"
 "Language-Team: Spanish (Spain)\n"
 "Language: es_ES\n"
@@ -15,6 +16,7 @@ msgstr ""
 msgid "Open"
 msgstr "Abrir"
 
+#, php-format
 msgid "They weighed %1$s, now %2$s"
 msgstr "Pesaban %1$s, ahora %2$s"
 
@@ -24,6 +26,7 @@ msgstr "Todavía no hay imágenes optimizadas."
 msgid "Done · reload"
 msgstr "Listo · recargar"
 
+#, php-format
 msgid "Paused · %d processed."
 msgstr "En pausa · %d procesadas."
 
@@ -33,26 +36,33 @@ msgstr "Continuar"
 msgid "Unexpected response"
 msgstr "Respuesta inesperada"
 
+#, php-format
 msgid "Working in the background… %1$s of %2$s"
 msgstr "Trabajando en segundo plano… %1$s de %2$s"
 
+#, php-format
 msgid " · %d with errors"
 msgstr " · %d con error"
 
+#, php-format
 msgid "Finished · %1$d processed%2$s. Site cache cleared."
 msgstr "Terminado · %1$d procesadas%2$s. Caché del sitio limpiada."
 
+#, php-format
 msgid "Restored %d image. Site cache cleared."
 msgid_plural "Restored %d images. Site cache cleared."
 msgstr[0] "Restaurada %d imagen. Caché del sitio limpiada."
 msgstr[1] "Restauradas %d imágenes. Caché del sitio limpiada."
 
+#, php-format
 msgid "Optimizing… %1$d processed%2$s"
 msgstr "Optimizando… %1$d procesadas%2$s"
 
+#, php-format
 msgid "Restoring… %1$d processed%2$s"
 msgstr "Restaurando… %1$d procesadas%2$s"
 
+#, php-format
 msgid "Stopped: %s. Check the site before continuing."
 msgstr "Se detuvo: %s. Revisa el sitio antes de continuar."
 
@@ -65,31 +75,47 @@ msgstr "Restaurando…"
 msgid "Pausing when the current batch ends…"
 msgstr "Pausando al terminar el lote actual…"
 
+msgid "Enter the address of a page on this site."
+msgstr "Escribe la dirección de una página de este sitio."
+
+msgid "Opening the page…"
+msgstr "Abriendo la página…"
+
+msgid "Scrolling through the page so every image loads…"
+msgstr "Recorriendo la página para que carguen todas las imágenes…"
+
+msgid "The page could not be opened here. The site may block being shown inside a frame (X-Frame-Options)."
+msgstr "No se pudo abrir la página aquí. Puede que el sitio impida mostrarse dentro de un marco (X-Frame-Options)."
+
+msgid "Every image is close to the size it is shown at. Nothing to fix here."
+msgstr "Todas las imágenes tienen un tamaño cercano al que se muestran. Nada que corregir."
+
+#, php-format
+msgid "%d image is larger than it is shown."
+msgid_plural "%d images are larger than they are shown."
+msgstr[0] "%d imagen es más grande de lo que se muestra."
+msgstr[1] "%d imágenes son más grandes de lo que se muestran."
+
+#, php-format
+msgid "Shown at %1$d px, the file is %2$d px wide"
+msgstr "Se muestra a %1$d px, el archivo mide %2$d px de ancho"
+
+#, php-format
+msgid "weighs %s"
+msgstr "pesa %s"
+
+#, php-format
+msgid "could save about %s"
+msgstr "se podrían ahorrar unos %s"
+
+msgid "Fix: in the page editor, pick a smaller image size (Medium or Large) or upload a version cropped to the size it is shown at."
+msgstr "Cómo corregirlo: en el editor de la página, elige un tamaño de imagen más chico (Mediano o Grande) o sube una versión recortada al tamaño en que se muestra."
+
+msgid "Background images are not included: only <img> tags."
+msgstr "No incluye imágenes de fondo: solo etiquetas <img>."
+
 msgid "Put every image back to its original? The WebP files are deleted and the site shows the JPG/PNG files again."
 msgstr "¿Devolver todas las imágenes a su original? Se borran los WebP y el sitio vuelve a mostrar los JPG/PNG."
-
-msgid "Quality %d"
-msgstr "Calidad %d"
-
-msgid "Max. %d px"
-msgstr "Máx. %d px"
-
-msgid "No maximum size"
-msgstr "Sin tamaño máximo"
-
-msgid "No WebP"
-msgstr "Sin WebP"
-
-msgid "dimensions"
-msgstr "dimensiones"
-
-msgid "compresses the original"
-msgstr "comprime el original"
-
-msgid "%d excluded"
-msgid_plural "%d excluded"
-msgstr[0] "%d excluida"
-msgstr[1] "%d excluidas"
 
 msgid "No image library"
 msgstr "Sin librería de imágenes"
@@ -97,20 +123,17 @@ msgstr "Sin librería de imágenes"
 msgid "no WebP"
 msgstr "sin WebP"
 
-msgid "Settings saved."
-msgstr "Ajustes guardados."
-
-msgid "The images with errors are pending again."
-msgstr "Las imágenes con error quedaron pendientes otra vez."
-
+#, php-format
 msgid "%1$s of %2$s image reviewed"
 msgid_plural "%1$s of %2$s images reviewed"
 msgstr[0] "%1$s de %2$s imagen revisada"
 msgstr[1] "%1$s de %2$s imágenes revisadas"
 
+#, php-format
 msgid "Includes %s outside the media library (sliders, theme)."
 msgstr "Incluye %s fuera de la biblioteca (sliders, tema)."
 
+#, php-format
 msgid "Optimize %s image"
 msgid_plural "Optimize %s images"
 msgstr[0] "Optimizar %s imagen"
@@ -122,6 +145,7 @@ msgstr "Todo optimizado"
 msgid "Pause"
 msgstr "Pausar"
 
+#, php-format
 msgid "%d with errors"
 msgid_plural "%d with errors"
 msgstr[0] "%d con error"
@@ -133,8 +157,57 @@ msgstr "Reintentar"
 msgid "See them in the media library"
 msgstr "Ver en la biblioteca"
 
-msgid "Settings"
-msgstr "Ajustes"
+msgid "Saved"
+msgstr "Ahorrado"
+
+msgid "Optimized"
+msgstr "Optimizadas"
+
+msgid "with WebP"
+msgstr "con WebP"
+
+msgid "Speed boosts"
+msgstr "Mejoras de velocidad"
+
+#, php-format
+msgid "%1$d of %2$d"
+msgstr "%1$d de %2$d"
+
+msgid "turned on"
+msgstr "activadas"
+
+msgid "Originals"
+msgstr "Originales"
+
+msgid "Intact"
+msgstr "Intactos"
+
+msgid "in the backup folder"
+msgstr "en la carpeta de respaldo"
+
+msgid "never touched"
+msgstr "nunca se tocaron"
+
+msgid "Settings saved."
+msgstr "Ajustes guardados."
+
+msgid "The images with errors are pending again."
+msgstr "Las imágenes con error quedaron pendientes otra vez."
+
+msgid "Images"
+msgstr "Imágenes"
+
+msgid "Loading"
+msgstr "Carga"
+
+msgid "Clean-up"
+msgstr "Limpieza"
+
+msgid "Server"
+msgstr "Servidor"
+
+msgid "Analysis"
+msgstr "Análisis"
 
 msgid "Quality"
 msgstr "Calidad"
@@ -151,6 +224,9 @@ msgstr "px por lado, sin deformar (0 = sin límite)"
 msgid "Optimize new uploads"
 msgstr "Optimizar al subir imágenes nuevas"
 
+msgid "Every image uploaded to the media library is optimized right away."
+msgstr "Cada imagen que se sube a la biblioteca de medios se optimiza de inmediato."
+
 msgid "Create WebP"
 msgstr "Crear WebP"
 
@@ -162,33 +238,6 @@ msgstr "Mostrar WebP en el sitio"
 
 msgid "The HTML points straight to the WebP. No JavaScript: a single download."
 msgstr "El HTML apunta directo al WebP. Sin JavaScript: una sola descarga."
-
-msgid "Lazy loading"
-msgstr "Carga diferida (lazy load)"
-
-msgid "Images below the fold load as they get close. The ones at the top load right away."
-msgstr "Las imágenes bajo la pantalla visible cargan al acercarse. Las de arriba cargan de inmediato."
-
-msgid "More options"
-msgstr "Más opciones"
-
-msgid "No lazy loading for the first"
-msgstr "Sin lazy las primeras"
-
-msgid "content images (the header never gets lazy loading). Raise it if there is a large slider at the top."
-msgstr "imágenes del contenido (la cabecera nunca lleva lazy). Subirlo si hay un slider grande arriba."
-
-msgid "Lazy loading for backgrounds"
-msgstr "Carga diferida de fondos"
-
-msgid "Section backgrounds (Elementor) and inline backgrounds, with a tiny script. The first sections load right away."
-msgstr "Fondos de secciones (Elementor) y fondos en línea, con un script mínimo. Las primeras secciones cargan de inmediato."
-
-msgid "No background lazy loading for the first"
-msgstr "Sin lazy de fondo las primeras"
-
-msgid "sections (the hero or top slider must be among them)."
-msgstr "secciones (la portada o el slider de arriba debe quedar dentro)."
 
 msgid "Also images outside the media library"
 msgstr "También imágenes fuera de la biblioteca"
@@ -208,17 +257,35 @@ msgstr "PNG a WebP sin pérdida"
 msgid "For logos or graphics with fine edges. Heavier files."
 msgstr "Para logos o gráficos con bordes finos. Pesa más."
 
-msgid ".htaccess fallback"
-msgstr "Respaldo por .htaccess"
+msgid "Exclude"
+msgstr "Excluir"
 
-msgid "For backgrounds inside CSS files (Elementor). Only in uploads."
-msgstr "Para fondos dentro de archivos CSS (Elementor). Solo en uploads."
+msgid "One per line: part of a URL, file name or class. Those images stay as JPG/PNG and without lazy loading."
+msgstr "Una por línea: parte de una URL, nombre de archivo o clase. Esas imágenes se quedan en JPG/PNG y sin lazy."
 
-msgid "Add width and height to images"
-msgstr "Agregar ancho y alto a las imágenes"
+msgid "Lazy loading"
+msgstr "Carga diferida (lazy load)"
 
-msgid "Prevents layout shifts while loading (CLS). Check the site after turning it on."
-msgstr "Evita saltos al cargar (CLS). Probar el sitio después de activarlo."
+msgid "Images below the fold load as they get close. The ones at the top load right away."
+msgstr "Las imágenes bajo la pantalla visible cargan al acercarse. Las de arriba cargan de inmediato."
+
+msgid "No lazy loading for the first"
+msgstr "Sin lazy las primeras"
+
+msgid "content images"
+msgstr "imágenes del contenido"
+
+msgid "Lazy loading for backgrounds"
+msgstr "Carga diferida de fondos"
+
+msgid "Section backgrounds (Elementor) and inline backgrounds, with a tiny script. The first sections load right away."
+msgstr "Fondos de secciones (Elementor) y fondos en línea, con un script mínimo. Las primeras secciones cargan de inmediato."
+
+msgid "No background lazy loading for the first"
+msgstr "Sin lazy de fondo las primeras"
+
+msgid "sections"
+msgstr "secciones"
 
 msgid "Prioritize the main image"
 msgstr "Priorizar la imagen principal"
@@ -226,23 +293,59 @@ msgstr "Priorizar la imagen principal"
 msgid "The first large image loads without lazy loading and with high priority, and the first section background (Elementor) is preloaded. Improves LCP."
 msgstr "La primera imagen grande se carga sin lazy y con prioridad alta, y el fondo de la primera sección (Elementor) se precarga. Mejora el LCP."
 
-msgid "Exclude"
-msgstr "Excluir"
+msgid "Add width and height to images"
+msgstr "Agregar ancho y alto a las imágenes"
 
-msgid "One per line: part of a URL, file name or class. Those images stay as JPG/PNG and without lazy loading."
-msgstr "Una por línea: parte de una URL, nombre de archivo o clase. Esas imágenes se quedan en JPG/PNG y sin lazy."
+msgid "Prevents layout shifts while loading (CLS). Check the site after turning it on."
+msgstr "Evita saltos al cargar (CLS). Probar el sitio después de activarlo."
 
-msgid "Long browser caching"
-msgstr "Caché larga en el navegador"
+msgid "Lightweight YouTube videos"
+msgstr "Videos de YouTube livianos"
 
-msgid "CSS, JS, images and fonts stay in the visitor's browser for one year (some hosts send only days). Goes in the root .htaccess and tests itself."
-msgstr "CSS, JS, imágenes y fuentes se guardan 1 año en el navegador del visitante (algunos hostings mandan solo días). Va en el .htaccess de la raíz y se prueba solo."
+msgid "Embedded YouTube videos show their thumbnail with a play button; the player (about 1 MB of JavaScript each) loads only on click. Same size and position on the page."
+msgstr "Los videos de YouTube incrustados muestran su miniatura con un botón de reproducir; el reproductor (cerca de 1 MB de JavaScript cada uno) se carga solo al hacer clic. Mismo tamaño y posición en la página."
 
-msgid "Load CSS without blocking"
-msgstr "Cargar CSS sin bloquear"
+msgid "Lightweight Google Maps"
+msgstr "Mapas de Google livianos"
 
-msgid "The listed stylesheets do not hold back the page. Only for CSS that is not visible at the top (footer icons, for example): check the site after turning it on."
-msgstr "Las hojas de estilo de la lista no frenan la carga de la página. Solo para CSS que no se ve arriba (íconos del pie, por ejemplo): revisar el sitio después de encenderlo."
+msgid "Embedded maps show a light placeholder with a pin; the map (about 1 MB) loads only on click. Same size and position on the page."
+msgstr "Los mapas incrustados muestran una vista liviana con un marcador; el mapa (cerca de 1 MB) carga solo al hacer clic. Mismo tamaño y posición en la página."
+
+msgid "New"
+msgstr "Nuevo"
+
+msgid "Text visible while fonts load"
+msgstr "Texto visible mientras cargan las fuentes"
+
+msgid "Adds font-display: swap to Google Fonts and to the fonts declared in the page, and connects to Google Fonts in advance. Text shows right away instead of staying invisible."
+msgstr "Agrega font-display: swap a Google Fonts y a las fuentes declaradas en la página, y se conecta a Google Fonts por adelantado. El texto se ve de inmediato en vez de quedar invisible."
+
+msgid "Files WordPress loads on every page that most sites never use. They only change the public site, never the admin."
+msgstr "Archivos que WordPress carga en todas las páginas y que la mayoría de los sitios no usa. Solo cambian el sitio público, nunca el panel."
+
+msgid "Remove the emoji script"
+msgstr "Quitar el script de emojis"
+
+msgid "Every current browser shows emoji on its own. Saves a script and its styles on every page."
+msgstr "Todos los navegadores actuales muestran los emojis por su cuenta. Ahorra un script y sus estilos en cada página."
+
+msgid "Remove embed discovery"
+msgstr "Quitar la detección de incrustaciones"
+
+msgid "YouTube and other embeds in your pages keep working. Other sites can no longer show your posts as embedded cards."
+msgstr "Los videos de YouTube y otras incrustaciones en tus páginas siguen funcionando. Otros sitios ya no podrán mostrar tus entradas como tarjetas incrustadas."
+
+msgid "Remove jQuery Migrate"
+msgstr "Quitar jQuery Migrate"
+
+msgid "A compatibility layer for old jQuery code. Check sliders, menus and forms after turning it on: very old themes may need it."
+msgstr "Una capa de compatibilidad para código jQuery antiguo. Revisa sliders, menús y formularios después de activarlo: los temas muy antiguos pueden necesitarla."
+
+msgid "Remove Dashicons for visitors"
+msgstr "Quitar Dashicons para los visitantes"
+
+msgid "The admin icon font is no longer loaded for visitors who are not logged in. If the theme uses it, it still loads."
+msgstr "La fuente de íconos del panel deja de cargarse para los visitantes sin sesión iniciada. Si el tema la usa, se sigue cargando."
 
 msgid "Non-blocking CSS"
 msgstr "CSS sin bloquear"
@@ -250,12 +353,55 @@ msgstr "CSS sin bloquear"
 msgid "One per line: part of the stylesheet URL or id. Only applied with the switch above turned on."
 msgstr "Una por línea: parte de la dirección o del id de la hoja de estilo. Se aplica solo con el interruptor de arriba encendido."
 
+msgid "Load CSS without blocking"
+msgstr "Cargar CSS sin bloquear"
+
+msgid "The listed stylesheets do not hold back the page. Only for CSS that is not visible at the top (footer icons, for example): check the site after turning it on."
+msgstr "Las hojas de estilo de la lista no frenan la carga de la página. Solo para CSS que no se ve arriba (íconos del pie, por ejemplo): revisar el sitio después de encenderlo."
+
+msgid "Long browser caching"
+msgstr "Caché larga en el navegador"
+
+msgid "CSS, JS, images and fonts stay in the visitor's browser for one year (some hosts send only days). Goes in the root .htaccess and tests itself."
+msgstr "CSS, JS, imágenes y fuentes se guardan 1 año en el navegador del visitante (algunos hostings mandan solo días). Va en el .htaccess de la raíz y se prueba solo."
+
+msgid ".htaccess fallback"
+msgstr "Respaldo por .htaccess"
+
+msgid "For backgrounds inside CSS files (Elementor). Only in uploads."
+msgstr "Para fondos dentro de archivos CSS (Elementor). Solo en uploads."
+
+msgid "Changes apply to the whole site when saved."
+msgstr "Los cambios se aplican a todo el sitio al guardar."
+
 msgid "Save"
 msgstr "Guardar"
 
-msgid "Originals"
-msgstr "Originales"
+msgid "Images larger than they are shown"
+msgstr "Imágenes más grandes de lo que se muestran"
 
+msgid "Opens a page of this site below, scrolls through it and compares each image with the space it takes on screen. It is the \"Properly size images\" warning in PageSpeed. Nothing is changed."
+msgstr "Abre aquí abajo una página del sitio, la recorre y compara cada imagen con el espacio que ocupa en pantalla. Es el aviso \"Usa un tamaño adecuado para las imágenes\" de PageSpeed. No se cambia nada."
+
+msgid "Page to check"
+msgstr "Página que se revisa"
+
+msgid "Device"
+msgstr "Dispositivo"
+
+msgid "Mobile"
+msgstr "Móvil"
+
+msgid "Desktop"
+msgstr "Escritorio"
+
+msgid "Check page"
+msgstr "Revisar página"
+
+msgid "Biggest savings"
+msgstr "Mayores ahorros"
+
+#, php-format
 msgid "%s with its original in the backup folder"
 msgid_plural "%s with their original in the backup folder"
 msgstr[0] "%s con el original en el respaldo"
@@ -264,6 +410,7 @@ msgstr[1] "%s con el original en el respaldo"
 msgid "Untouched: the plugin has not modified them"
 msgstr "Intactos: el plugin no los ha tocado"
 
+#, php-format
 msgid "%1$s image has a compressed JPG/PNG; its original is intact in %2$s, with the same folders. The rest keep their original in place."
 msgid_plural "%1$s images have a compressed JPG/PNG; their originals are intact in %2$s, with the same folders. The rest keep their original in place."
 msgstr[0] "%1$s imagen tiene el JPG/PNG comprimido; su original está intacto en %2$s, con las mismas carpetas. Las demás conservan su original en su lugar."
@@ -272,6 +419,7 @@ msgstr[1] "%1$s imágenes tienen el JPG/PNG comprimido; su original está intact
 msgid "The JPG/PNG files are exactly as they were: the plugin only creates the WebP next to them. If it is deactivated, the site shows the originals again right away."
 msgstr "Los JPG/PNG siguen tal cual estaban: el plugin solo crea el WebP al lado. Si se desactiva, el sitio vuelve a mostrar los originales al instante."
 
+#, php-format
 msgid "For a single image: %s, Optimization column."
 msgstr "Para una sola imagen: %s, columna Optimización."
 
@@ -293,18 +441,19 @@ msgstr "Probado: el servidor no lo aplica (no afecta al sitio)."
 msgid "The test failed and the rule removed itself."
 msgstr "Falló la prueba y se quitó solo."
 
+msgid "It will be tested when the first image is optimized."
+msgstr "Se probará al optimizar la primera imagen."
+
 msgid "It could not be tested."
 msgstr "No se pudo probar."
 
 msgid "The root .htaccess cannot be written."
 msgstr "No se puede escribir el .htaccess de la raíz."
 
-msgid "It will be tested when the first image is optimized."
-msgstr "Se probará al optimizar la primera imagen."
-
 msgid "What should happen to the images?"
 msgstr "¿Qué hacemos con las imágenes?"
 
+#, php-format
 msgid "%s image has a compressed JPG/PNG. Its original is saved in the backup folder."
 msgid_plural "%s images have a compressed JPG/PNG. Their originals are saved in the backup folder."
 msgstr[0] "%s imagen tiene el JPG/PNG comprimido. Su original está guardado en el respaldo."
@@ -337,9 +486,11 @@ msgstr "Esperando que termine un lote en curso…"
 msgid "Done. Deactivating…"
 msgstr "Listo. Desactivando…"
 
+#, php-format
 msgid "Restoring… %1$d of %2$d"
 msgstr "Restaurando… %1$d de %2$d"
 
+#, php-format
 msgid "Stopped (%s). The plugin was not deactivated."
 msgstr "Se detuvo (%s). No se desactivó el plugin."
 
@@ -364,6 +515,7 @@ msgstr "Optimizar"
 msgid "Every 5 minutes (Beyond Optimization)"
 msgstr "Cada 5 minutos (Beyond Optimization)"
 
+#, php-format
 msgid "Home page HTTP %d: the rule was removed."
 msgstr "Portada HTTP %d: la regla se quitó."
 
@@ -373,18 +525,22 @@ msgstr "sí"
 msgid "no"
 msgstr "no"
 
+#, php-format
 msgid "Library: %1$s · WebP: %2$s"
 msgstr "Librería: %1$s · WebP: %2$s"
 
 msgid "none"
 msgstr "ninguna"
 
+#, php-format
 msgid "JPG/PNG images: %1$d · reviewed: %2$d (optimized %3$d, unchanged %4$d) · errors: %5$d · pending: %6$d"
 msgstr "Imágenes JPG/PNG: %1$d · revisadas: %2$d (optimizadas %3$d, sin cambios %4$d) · error: %5$d · pendientes: %6$d"
 
+#, php-format
 msgid "Size: %1$s → %2$s (−%3$d%%)"
 msgstr "Peso: %1$s → %2$s (−%3$d%%)"
 
+#, php-format
 msgid "Outside the media library%1$s: %2$d (with WebP %3$d, unchanged %4$d, errors %5$d, pending %6$d) · %7$s → %8$s"
 msgstr "Fuera de la biblioteca%1$s: %2$d (con WebP %3$d, sin cambios %4$d, error %5$d, pendientes %6$d) · %7$s → %8$s"
 
@@ -400,6 +556,7 @@ msgstr "trabajando (WP-Cron cada 5 min)"
 msgid "stopped"
 msgstr "detenido"
 
+#, php-format
 msgid "Settings: quality %1$d · max. %2$d px · WebP %3$s · serve WebP %4$s · .htaccess %5$s · dimensions %6$s · LCP %7$s"
 msgstr "Ajustes: calidad %1$d · máx. %2$d px · WebP %3$s · mostrar WebP %4$s · .htaccess %5$s · dimensiones %6$s · LCP %7$s"
 
@@ -412,17 +569,21 @@ msgstr "Prueba .htaccess:"
 msgid "test:"
 msgstr "prueba:"
 
+#, php-format
 msgid "Long cache: %1$s · Non-blocking CSS: %2$s"
 msgstr "Caché larga: %1$s · CSS sin bloquear: %2$s"
 
+#, php-format
 msgid "%d image with errors is pending again."
 msgid_plural "%d images with errors are pending again."
 msgstr[0] "%d imagen con error vuelve a pendiente."
 msgstr[1] "%d imágenes con error vuelven a pendientes."
 
+#, php-format
 msgid "Outside the media library: %d new or changed."
 msgstr "Fuera de la biblioteca: %d nuevas o cambiadas."
 
+#, php-format
 msgid "%d processed. Cache cleared."
 msgid_plural "%d processed. Cache cleared."
 msgstr[0] "%d procesada. Caché limpiada."
@@ -437,15 +598,19 @@ msgstr "Indica --id=<id> o --all."
 msgid "Restore every image to its original?"
 msgstr "¿Restaurar todas las imágenes a su original?"
 
+#, php-format
 msgid "%1$d restored · %2$d outside the media library."
 msgstr "%1$d restauradas · %2$d fuera de la biblioteca."
 
+#, php-format
 msgid "Cannot read %s"
 msgstr "No se puede leer %s"
 
+#, php-format
 msgid ".webp URLs before: %1$d · after: %2$d"
 msgstr "URLs .webp antes: %1$d · después: %2$d"
 
+#, php-format
 msgid "%s is active and also optimizes images. Deactivate it so images are not compressed twice or served as different WebP files."
 msgstr "%s está activo y también optimiza imágenes. Desactívalo para que no se compriman dos veces ni se entreguen WebP distintos."
 
@@ -458,6 +623,7 @@ msgstr "la creación de WebP"
 msgid "WebP replacement"
 msgstr "el reemplazo por WebP"
 
+#, php-format
 msgid "LiteSpeed Cache has %s turned on. Turn it off in LiteSpeed Cache → Image Optimization."
 msgstr "LiteSpeed Cache tiene encendida %s. Apágalo en LiteSpeed Cache → Optimización de imágenes."
 
@@ -476,6 +642,7 @@ msgstr "Elementor (Lazy Load Background Images, en Elementor → Ajustes → Fun
 msgid "Woodmart (Theme settings → Performance → Lazy loading)"
 msgstr "Woodmart (Opciones del tema → Rendimiento → Lazy loading)"
 
+#, php-format
 msgid "Another lazy loader is active: %s. Keep only one. Recommended: turn the other one off and use this plugin's, which needs no JavaScript and does not delay the main image."
 msgstr "Otro lazy load está activo: %s. Deja uno solo. Recomendado: apagar el otro y usar el de este plugin, que no usa JavaScript y no retrasa la imagen principal."
 
@@ -494,6 +661,7 @@ msgstr "No se puede leer el archivo."
 msgid "The server has neither Imagick nor GD."
 msgstr "El servidor no tiene Imagick ni GD."
 
+#, php-format
 msgid "Processing error: %s"
 msgstr "Error al procesar: %s"
 
@@ -512,12 +680,14 @@ msgstr "Imagen de más de 50 megapíxeles: se deja como está."
 msgid "The file could not be read."
 msgstr "No se pudo leer el archivo."
 
+#, php-format
 msgid "Unexpected format (%s)."
 msgstr "Formato inesperado (%s)."
 
 msgid "The temporary file could not be created."
 msgstr "No se pudo crear el archivo temporal."
 
+#, php-format
 msgid "The written image is not %s; it is discarded."
 msgstr "La imagen escrita no salió en %s; no se usa."
 
@@ -533,6 +703,7 @@ msgstr "Fuera de la carpeta uploads."
 msgid "Not a valid JPG or PNG."
 msgstr "No es un JPG ni PNG válido."
 
+#, php-format
 msgid "HTTP %d: the rule was removed."
 msgstr "HTTP %d: la regla se quitó."
 
@@ -554,17 +725,12 @@ msgstr "No se pudo guardar el respaldo; el archivo no se tocó."
 msgid "The file could not be replaced."
 msgstr "No se pudo reemplazar el archivo."
 
+#, php-format
 msgid "Could not restore: %s"
 msgstr "No se pudo restaurar: %s"
 
-msgid "Image optimization for PageSpeed without external services: WebP next to every JPG/PNG (media library, sliders and theme images), served without JavaScript, native lazy loading, LCP hints and long browser caching. Originals are never touched by default. Built at Beyond Agency."
-msgstr "Optimización de imágenes para PageSpeed sin servicios externos: WebP al lado de cada JPG/PNG (biblioteca, sliders e imágenes del tema), entregado sin JavaScript, lazy load nativo, prioridad para el LCP y caché larga en el navegador. Por defecto los originales nunca se tocan. Desarrollado en Beyond Agency."
-
-msgid "Lightweight YouTube videos"
-msgstr "Videos de YouTube livianos"
-
-msgid "Embedded YouTube videos show their thumbnail with a play button; the player (about 1 MB of JavaScript each) loads only on click. Same size and position on the page."
-msgstr "Los videos de YouTube incrustados muestran su miniatura con un botón de reproducir; el reproductor (cerca de 1 MB de JavaScript cada uno) se carga solo al hacer clic. Mismo tamaño y posición en la página."
-
 msgid "YouTube video"
 msgstr "Video de YouTube"
+
+msgid "Show map"
+msgstr "Ver mapa"

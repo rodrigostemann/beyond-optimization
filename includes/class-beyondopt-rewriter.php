@@ -32,6 +32,17 @@
  * and a play button. The YouTube player, about 1 MB of JavaScript per video, only loads when
  * the visitor clicks, and then starts playing.
  *
+ * Lightweight Google Maps (optional, off by default): same idea as YouTube. Each embedded map
+ * shows a light placeholder with a pin and a "Show map" button; the map (about 1 MB between
+ * scripts, tiles and fonts) loads inside the same iframe on click. Google gives no thumbnail
+ * without an API key, so the placeholder is drawn with CSS.
+ *
+ * Fonts (optional, off by default): Google Fonts URLs get display=swap (or have auto/block
+ * replaced), inline @font-face rules without font-display get font-display: swap, and a
+ * preconnect to fonts.gstatic.com is added when the page uses Google Fonts. Text shows right
+ * away in a fallback font instead of staying invisible while the font downloads. @font-face
+ * rules inside the theme's own CSS files are not changed.
+ *
  * Non-blocking CSS (optional, off by default): the listed stylesheets are requested with
  * media="print" and switched to "all" once loaded, so they do not hold back the first paint.
  * Meant for CSS that is not visible at the top (Font Awesome icons in the footer, for example):
@@ -56,7 +67,7 @@ class BeyondOpt_Rewriter {
 
 	public static function init() {
 		$s = BeyondOpt_Settings::get();
-		if ( empty( $s['serve_webp'] ) && empty( $s['add_dimensions'] ) && empty( $s['lcp'] ) && empty( $s['lazy'] ) && empty( $s['lazy_bg'] ) && empty( $s['css_async'] ) && empty( $s['yt_facade'] ) ) {
+		if ( empty( $s['serve_webp'] ) && empty( $s['add_dimensions'] ) && empty( $s['lcp'] ) && empty( $s['lazy'] ) && empty( $s['lazy_bg'] ) && empty( $s['css_async'] ) && empty( $s['yt_facade'] ) && empty( $s['maps_facade'] ) && empty( $s['font_swap'] ) ) {
 			return;
 		}
 		add_action( 'template_redirect', array( __CLASS__, 'start' ), 1 );
@@ -135,8 +146,14 @@ class BeyondOpt_Rewriter {
 		if ( ! empty( $s['yt_facade'] ) ) {
 			$html = self::youtube_facades( $html );
 		}
+		if ( ! empty( $s['maps_facade'] ) ) {
+			$html = self::maps_facades( $html );
+		}
 		if ( ! empty( $s['lazy'] ) ) {
 			$html = self::lazy_iframes( $html );
+		}
+		if ( ! empty( $s['font_swap'] ) ) {
+			$html = self::fonts( $html );
 		}
 		if ( ! empty( $s['lazy_bg'] ) ) {
 			$html = self::lazy_backgrounds( $html, (int) $s['lazy_bg_skip'] );
@@ -461,6 +478,108 @@ class BeyondOpt_Rewriter {
 				$new = preg_replace( '~^<iframe\b~i', '<iframe allow="autoplay; encrypted-media; picture-in-picture; fullscreen"', $new );
 			}
 			$html = substr_replace( $html, $new, $offset, strlen( $tag ) );
+		}
+		return $html;
+	}
+
+	/**
+	 * Google Maps iframes → placeholder with a pin and a button (srcdoc). The click opens the real
+	 * map inside the same iframe. Same exceptions as the YouTube facade.
+	 */
+	private static function maps_facades( $html ) {
+		if ( false === stripos( $html, 'google' ) || ! preg_match_all( '~<iframe\b[^>]*>~i', $html, $matches, PREG_OFFSET_CAPTURE ) ) {
+			return $html;
+		}
+		$header_end = 0;
+		if ( preg_match( '~</header>~i', $html, $hm, PREG_OFFSET_CAPTURE ) ) {
+			$header_end = $hm[0][1];
+		}
+		$e = function ( $text ) {
+			return htmlspecialchars( $text, ENT_QUOTES, 'UTF-8' );
+		};
+		for ( $i = count( $matches[0] ) - 1; $i >= 0; $i-- ) {
+			list( $tag, $offset ) = $matches[0][ $i ];
+			if ( $offset < $header_end || self::inside_noscript( $html, $offset ) || preg_match( '~\s(srcdoc|data-src|data-lazy-src)\s*=~i', $tag ) || preg_match( '~\b(no-lazy|skip-lazy)\b~i', $tag ) || ( self::$excl && self::excluded( $tag ) ) ) {
+				continue;
+			}
+			if ( ! preg_match( '~\ssrc\s*=\s*(["\'])(.*?)\1~is', $tag, $sm ) ) {
+				continue;
+			}
+			$src = html_entity_decode( trim( $sm[2] ), ENT_QUOTES );
+			if ( ! preg_match( '~^(?:https?:)?//(?:www\.|maps\.)?google\.[a-z.]{2,6}/maps(?:/embed|\?|/)~i', $src ) ) {
+				continue;
+			}
+			if ( 0 === strpos( $src, '//' ) ) {
+				$src = 'https:' . $src;
+			}
+			$title = preg_match( '~\stitle\s*=\s*(["\'])(.*?)\1~is', $tag, $tm ) ? trim( html_entity_decode( $tm[2], ENT_QUOTES ) ) : '';
+			$label = __( 'Show map', 'beyond-optimization' );
+
+			$doc = '<style>*{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;overflow:hidden}'
+				. 'a{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;height:100%;'
+				. 'color:#1f2937;font:600 14px/1.3 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-decoration:none;'
+				. 'background:#e9eef2;background-image:linear-gradient(115deg,transparent 46%,#fff 46%,#fff 50%,transparent 50%),'
+				. 'linear-gradient(25deg,transparent 62%,#fde68a 62%,#fde68a 65%,transparent 65%),'
+				. 'linear-gradient(#dfe6ec 2px,transparent 2px),linear-gradient(90deg,#dfe6ec 2px,transparent 2px);'
+				. 'background-size:100% 100%,100% 100%,48px 48px,48px 48px}'
+				. 'svg{filter:drop-shadow(0 4px 6px rgba(0,0,0,.25))}'
+				. 'span{padding:9px 16px;border-radius:999px;background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.15)}'
+				. 'small{max-width:80%;color:#4b5563;font-weight:500;text-align:center}a:hover span{background:#f3f4f6}</style>'
+				. '<a href="' . $e( $src ) . '" aria-label="' . $e( '' !== $title ? $title : $label ) . '">'
+				. '<svg width="34" height="46" viewBox="0 0 34 46" aria-hidden="true"><path fill="#ea4335" d="M17 0C7.6 0 0 7.4 0 16.6 0 29 17 46 17 46s17-17 17-29.4C34 7.4 26.4 0 17 0z"/><circle cx="17" cy="16.5" r="6.5" fill="#a50e0e"/></svg>'
+				. '<span>' . $e( $label ) . '</span>'
+				. ( '' !== $title ? '<small>' . $e( $title ) . '</small>' : '' )
+				. '</a>';
+
+			$new  = preg_replace( '~^<iframe\b~i', '<iframe srcdoc="' . $e( $doc ) . '"', $tag );
+			$html = substr_replace( $html, $new, $offset, strlen( $tag ) );
+		}
+		return $html;
+	}
+
+	/**
+	 * font-display: swap for Google Fonts and inline @font-face rules, plus a preconnect.
+	 */
+	private static function fonts( $html ) {
+		$google = false;
+		$html   = preg_replace_callback(
+			'~(https?:)?//fonts\.googleapis\.com/css2?\?[^"\'\s<>)]+~i',
+			function ( $m ) use ( &$google ) {
+				$google = true;
+				$url    = $m[0];
+				if ( preg_match( '~([?&]|&amp;)display=(auto|block)\b~i', $url ) ) {
+					return preg_replace( '~(([?&]|&amp;)display=)(auto|block)\b~i', '${1}swap', $url );
+				}
+				if ( preg_match( '~([?&]|&amp;)display=~i', $url ) ) {
+					return $url;
+				}
+				return $url . ( false !== strpos( $url, '&amp;' ) ? '&amp;' : '&' ) . 'display=swap';
+			},
+			$html
+		);
+
+		if ( false !== stripos( $html, '@font-face' ) ) {
+			$html = preg_replace_callback(
+				'~(<style\b[^>]*>)(.*?)(</style>)~is',
+				function ( $m ) {
+					if ( false === stripos( $m[2], '@font-face' ) ) {
+						return $m[0];
+					}
+					$css = preg_replace_callback(
+						'~@font-face\s*\{([^{}]*)\}~i',
+						function ( $f ) {
+							return false !== stripos( $f[1], 'font-display' ) ? $f[0] : '@font-face{font-display:swap;' . $f[1] . '}';
+						},
+						$m[2]
+					);
+					return $m[1] . $css . $m[3];
+				},
+				$html
+			);
+		}
+
+		if ( $google && ! preg_match( '~<link\b[^>]*rel=["\']?preconnect[^>]*fonts\.gstatic\.com~i', $html ) ) {
+			$html = self::head_insert( $html, '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>' );
 		}
 		return $html;
 	}

@@ -4,7 +4,7 @@ Tags: images, webp, optimization, pagespeed, lazy load
 Requires at least: 5.8
 Tested up to: 6.7
 Requires PHP: 7.4
-Stable tag: 2.1.0
+Stable tag: 2.2.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -21,6 +21,10 @@ Beyond Optimization speeds up image delivery for Google PageSpeed using only you
 * Native lazy loading for images and iframes, and lazy loading for Elementor section backgrounds
 * Optional width/height attributes, LCP image priority and hero background preload
 * One-year browser caching for static files, tested right after it is written
+* Optional lightweight YouTube videos and Google Maps that load on click
+* Optional font-display: swap for Google Fonts and inline @font-face rules
+* Optional front-end clean-up: emoji script, embeds, jQuery Migrate and Dashicons for visitors
+* A page check that lists images much larger than the space they take on screen
 * Gentle batches for shared hosting, with WP-Cron finishing the job if the tab is closed
 * WP-CLI commands
 
@@ -43,6 +47,15 @@ By default the original JPG/PNG files are never modified, so the site goes back 
 Yes. The HTML points straight to the WebP file, so it does not depend on the Accept header. Behind Cloudflare, the plugin suggests turning off the .htaccess fallback.
 
 == Changelog ==
+
+= 2.2.0 =
+* New admin screen: header with savings, optimized images, active speed features and the state of the originals; settings in tabs (Images, Loading, Clean-up, Server, Analysis, Originals) as cards with live on/off state and test badges.
+* Optional lightweight Google Maps: embedded maps show a CSS placeholder with a pin and load on click.
+* Optional font fix: display=swap for Google Fonts, font-display: swap for inline @font-face rules and a preconnect to fonts.gstatic.com.
+* Optional front-end clean-up, one switch each: emoji script and styles, oEmbed discovery and wp-embed, jQuery Migrate, Dashicons for visitors.
+* Analysis tab: opens a page of the site at mobile or desktop width and lists images much wider than they are shown, with the estimated saving.
+* Biggest savings list with thumbnails.
+* All new features ship turned off; existing settings are kept.
 
 = 2.1.0 =
 * Optional lightweight YouTube videos: embedded YouTube iframes show their thumbnail and a play button through srcdoc, and the player loads only on click. The iframe keeps its size, classes and position, so theme CSS still applies.

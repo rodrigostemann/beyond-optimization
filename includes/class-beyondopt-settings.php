@@ -38,6 +38,12 @@ class BeyondOpt_Settings {
 			'css_async'         => 0,    // Load the listed stylesheets without blocking (media="print" + onload).
 			'css_async_list'    => 'font-awesome', // One per line: part of the stylesheet URL or id.
 			'yt_facade'         => 0,    // YouTube iframes show a thumbnail; the player loads on click.
+			'maps_facade'       => 0,    // Google Maps iframes show a placeholder; the map loads on click.
+			'font_swap'         => 0,    // font-display: swap for Google Fonts and inline @font-face, plus preconnect.
+			'no_emoji'          => 0,    // Remove the WordPress emoji script and styles (browsers draw emoji natively).
+			'no_embeds'         => 0,    // Remove the oEmbed discovery links and wp-embed script from the front end.
+			'no_jquery_migrate' => 0,    // Load jQuery without jQuery Migrate on the front end (old themes may need it).
+			'no_dashicons'      => 0,    // Do not load Dashicons for visitors who are not logged in.
 		);
 	}
 
@@ -69,7 +75,7 @@ class BeyondOpt_Settings {
 		$clean['lazy_skip']    = min( 20, absint( isset( $input['lazy_skip'] ) ? $input['lazy_skip'] : $defaults['lazy_skip'] ) );
 		$clean['lazy_bg_skip'] = min( 20, absint( isset( $input['lazy_bg_skip'] ) ? $input['lazy_bg_skip'] : $defaults['lazy_bg_skip'] ) );
 
-		foreach ( array( 'auto_upload', 'compress_original', 'webp', 'png_lossless', 'serve_webp', 'htaccess', 'add_dimensions', 'lcp', 'lazy', 'lazy_bg', 'extras', 'cache_static', 'css_async', 'yt_facade' ) as $flag ) {
+		foreach ( array( 'auto_upload', 'compress_original', 'webp', 'png_lossless', 'serve_webp', 'htaccess', 'add_dimensions', 'lcp', 'lazy', 'lazy_bg', 'extras', 'cache_static', 'css_async', 'yt_facade', 'maps_facade', 'font_swap', 'no_emoji', 'no_embeds', 'no_jquery_migrate', 'no_dashicons' ) as $flag ) {
 			$clean[ $flag ] = empty( $input[ $flag ] ) ? 0 : 1;
 		}
 
