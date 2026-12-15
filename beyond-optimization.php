@@ -3,7 +3,7 @@
  * Plugin Name:       Beyond Optimization
  * Plugin URI:        https://www.beyondagency.cl
  * Description:       Image optimization for PageSpeed without external services: WebP next to every JPG/PNG (media library, sliders and theme images), served without JavaScript, native lazy loading, LCP hints, lightweight YouTube and Google Maps embeds, font and WordPress clean-up, and long browser caching. Originals are never touched by default. Built at Beyond Agency.
- * Version:           2.3.2
+ * Version:           2.3.3
  * Requires at least: 5.8
  * Requires PHP:      7.4
  * Author:            Rodrigo Stemann
@@ -23,7 +23,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'BEYONDOPT_VERSION', '2.3.2' );
+define( 'BEYONDOPT_VERSION', '2.3.3' );
 define( 'BEYONDOPT_FILE', __FILE__ );
 define( 'BEYONDOPT_DIR', plugin_dir_path( __FILE__ ) );
 define( 'BEYONDOPT_URL', plugin_dir_url( __FILE__ ) );
@@ -42,6 +42,7 @@ require_once BEYONDOPT_DIR . 'includes/class-beyondopt-cache.php';
 require_once BEYONDOPT_DIR . 'includes/class-beyondopt-cleanup.php';
 require_once BEYONDOPT_DIR . 'includes/class-beyondopt-conflicts.php';
 require_once BEYONDOPT_DIR . 'includes/class-beyondopt-admin.php';
+require_once BEYONDOPT_DIR . 'includes/class-beyondopt-credit.php';
 require_once BEYONDOPT_DIR . 'includes/class-beyondopt-plugin.php';
 
 register_activation_hook( __FILE__, array( 'BeyondOpt_Plugin', 'activate' ) );

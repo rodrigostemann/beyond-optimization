@@ -1101,3 +1101,17 @@ msgstr ""
 #: includes/class-beyondopt-rewriter.php:516
 msgid "Show map"
 msgstr ""
+
+msgid "Custom development"
+msgstr ""
+
+#. translators: %s: agency name, linked to its website.
+#, php-format
+msgid "Made by %s."
+msgstr ""
+
+msgid "Need custom WordPress development?"
+msgstr ""
+
+msgid "Let's talk"
+msgstr ""

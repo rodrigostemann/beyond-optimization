@@ -90,6 +90,7 @@ includes/
   class-beyondopt-cache.php             Root .htaccess browser cache and its self-test
   class-beyondopt-cleanup.php           Front-end clean-up (emoji, embeds, jQuery Migrate, Dashicons)
   class-beyondopt-conflicts.php         Conflicting plugins and settings
+  class-beyondopt-credit.php            "Made by Beyond Agency" line and plugins-list link
   class-beyondopt-admin.php             Admin screen, media library column, AJAX
   class-beyondopt-cli.php               WP-CLI commands
 assets/                                 Admin CSS and JavaScript

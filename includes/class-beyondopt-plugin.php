@@ -26,6 +26,7 @@ class BeyondOpt_Plugin {
 
 	private function __construct() {
 		add_action( 'init', array( $this, 'load_textdomain' ) );
+		BeyondOpt_Credit::init();
 		add_action( 'plugins_loaded', array( $this, 'boot' ) );
 	}
 

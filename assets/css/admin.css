@@ -89,29 +89,20 @@
 	gap: 12px;
 }
 
-.bo-logo {
-	display: grid;
-	place-items: center;
-	width: 40px;
-	height: 40px;
-	border-radius: 12px;
-	background: #fff;
-	color: var(--bo-brand);
-}
-
-.bo-logo svg {
-	width: 22px;
-	height: 22px;
-	fill: currentColor;
-	stroke: none;
+.bo-wordmark {
+	display: block;
+	width: auto;
+	height: 30px;
 }
 
 .beyondopt .bo-brand h1 {
 	margin: 0;
-	padding: 0;
+	padding: 0 0 0 12px;
+	border-left: 1px solid rgba(255, 255, 255, .35);
 	color: #fff;
 	font-size: 22px;
-	font-weight: 700;
+	font-weight: 500;
+	line-height: 30px;
 	letter-spacing: -.01em;
 }
 
@@ -1111,4 +1102,26 @@
 	margin: 0;
 	color: #646970;
 	font-size: 12px;
+}
+
+/* Agency credit */
+
+.beyond-credit {
+	margin: 32px 0 8px;
+	color: #646970;
+	font-size: 13px;
+	line-height: 1.6;
+	text-align: center;
+}
+
+.beyond-credit a {
+	color: #6e5cf6;
+	font-weight: 600;
+	text-decoration: none;
+}
+
+.beyond-credit a:hover,
+.beyond-credit a:focus {
+	color: #5847e0;
+	text-decoration: underline;
 }

@@ -732,3 +732,17 @@ msgstr "Video de YouTube"
 
 msgid "Show map"
 msgstr "Ver mapa"
+
+msgid "Custom development"
+msgstr "Desarrollos a medida"
+
+#. translators: %s: agency name, linked to its website.
+#, php-format
+msgid "Made by %s."
+msgstr "Hecho por %s."
+
+msgid "Need custom WordPress development?"
+msgstr "¿Necesitas un desarrollo a medida en WordPress?"
+
+msgid "Let's talk"
+msgstr "Conversemos"

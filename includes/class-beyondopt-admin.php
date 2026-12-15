@@ -163,8 +163,8 @@ class BeyondOpt_Admin {
 			<section class="bo-hero">
 				<div class="bo-hero-top">
 					<div class="bo-brand">
-						<span class="bo-logo" aria-hidden="true"><?php echo self::icon( 'bolt' ); // phpcs:ignore WordPress.Security.EscapeOutput ?></span>
-						<h1>Beyond Optimization</h1>
+						<img class="bo-wordmark" src="<?php echo esc_url( plugins_url( 'assets/img/beyond-logo.svg', BEYONDOPT_FILE ) ); ?>" alt="" width="124" height="32">
+						<h1><span class="screen-reader-text">Beyond </span>Optimization</h1>
 						<span class="bo-version">v<?php echo esc_html( BEYONDOPT_VERSION ); ?></span>
 					</div>
 					<span class="bo-engine <?php echo $webp ? '' : 'bo-engine-bad'; ?>">
@@ -478,6 +478,7 @@ class BeyondOpt_Admin {
 					<p><button type="button" class="bo-btn bo-btn-danger" id="bo-restore" data-modified="<?php echo (int) $modified; ?>" <?php disabled( 0 === $st['done'] + $st['errors'] ); ?>><?php echo $modified ? esc_html__( 'Restore the originals of all images', 'beyond-optimization' ) : esc_html__( 'Remove the optimization from all images', 'beyond-optimization' ); ?></button></p>
 				</div>
 			</section>
+			<?php BeyondOpt_Credit::render(); ?>
 		</div>
 		<?php
 	}
